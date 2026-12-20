@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever files change so phones pick up the update.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const CACHE = `bible-game-${VERSION}`;
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
@@ -7,7 +7,7 @@ const CORE = [
   'js/games/index.js', 'js/games/common.js', 'js/games/summary.js', 'js/games/quiz.js', 'js/games/typing.js',
   'js/games/flashcards.js', 'js/games/people.js', 'js/games/order.js', 'js/games/keyverse.js',
   'js/games/truefalse.js', 'js/games/chaptermatch.js',
-  'data/books.js', 'data/verses.js', 'data/helpers.js', 'data/books/genesis/deep1.js', 'data/books/genesis/deep2.js', 'data/books/genesis/deep3.js', 'data/books/genesis/deep4.js', 'data/books/genesis.js', 'data/books/genesis/part1.js', 'data/books/genesis/part2.js', 'data/books/exodus.js', 'data/books/exodus/part1.js', 'data/books/exodus/part2.js', 'data/books/exodus/part3.js', 'data/books/exodus/part4.js', 'data/books/leviticus.js', 'data/books/leviticus/part1.js', 'data/books/leviticus/part2.js', 'data/books/leviticus/part3.js', 'data/books/numbers.js', 'data/books/numbers/part1.js', 'data/books/numbers/part2.js', 'data/books/numbers/part3.js', 'data/books/numbers/part4.js', 'data/books/ruth.js', 'data/books/mark.js',
+  'data/books.js', 'data/verses.js', 'data/helpers.js', 'data/books/genesis/deep1.js', 'data/books/genesis/deep2.js', 'data/books/genesis/deep3.js', 'data/books/genesis/deep4.js', 'data/books/genesis.js', 'data/books/genesis/part1.js', 'data/books/genesis/part2.js', 'data/books/exodus.js', 'data/books/exodus/part1.js', 'data/books/exodus/part2.js', 'data/books/exodus/part3.js', 'data/books/exodus/part4.js', 'data/books/leviticus.js', 'data/books/leviticus/part1.js', 'data/books/leviticus/part2.js', 'data/books/leviticus/part3.js', 'data/books/numbers.js', 'data/books/numbers/part1.js', 'data/books/numbers/part2.js', 'data/books/numbers/part3.js', 'data/books/numbers/part4.js', 'data/books/deuteronomy.js', 'data/books/deuteronomy/part1.js', 'data/books/deuteronomy/part2.js', 'data/books/deuteronomy/part3.js', 'data/books/deuteronomy/part4.js', 'data/books/ruth.js', 'data/books/mark.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 
