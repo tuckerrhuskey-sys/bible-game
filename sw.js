@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever files change so phones pick up the update.
-const VERSION = 'v8';
+const VERSION = 'v9';
 const CACHE = `bible-game-${VERSION}`;
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
