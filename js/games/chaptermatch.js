@@ -1,0 +1,39 @@
+import { h, add, shuffle, sample } from '../util.js';
+import { progressLine, feedback } from './common.js';
+
+export const chaptermatch = {
+  id: 'chaptermatch',
+  name: 'Chapter Match',
+  icon: '🧩',
+  desc: 'Given an event, pick which chapter it\'s in',
+  scopes: ['book'],
+  available: (p) => p.chapters.filter((c) => c.events.length).length >= 2,
+  run(root, pack, finish) {
+    const chNums = pack.chapters.map((c) => c.ch);
+    const rounds = sample(pack.events, 10);
+    let i = 0, score = 0;
+    const step = () => {
+      root.replaceChildren();
+      const ev = rounds[i];
+      // Mix in nearby chapters so it isn't too easy in long books.
+      const near = chNums.filter((n) => n !== ev.ch).sort((a, b) => Math.abs(a - ev.ch) - Math.abs(b - ev.ch));
+      const wrong = shuffle(near.slice(0, 6)).slice(0, Math.min(3, near.length));
+      const opts = shuffle([ev.ch, ...wrong]);
+      const next = h('button', { class: 'btn', hidden: true, onclick: () => (++i < rounds.length ? step() : finish({ score, total: rounds.length, passed: score / rounds.length >= 0.8 })) }, i + 1 < rounds.length ? 'Next' : 'See results');
+      const fb = h('div');
+      const btns = opts.map((n) => h('button', { class: 'choice', onclick: () => {
+        if (!next.hidden) return;
+        const ok = n === ev.ch;
+        if (ok) score++;
+        btns.forEach((b, k) => {
+          if (opts[k] === ev.ch) b.classList.add('correct');
+          else if (opts[k] === n) b.classList.add('wrong');
+        });
+        fb.replaceWith(feedback(ok, pack, ev.r));
+        next.hidden = false;
+      } }, `Chapter ${n}`));
+      add(root, progressLine(i, rounds.length, `Score ${score}`), h('div', { class: 'question' }, ev.t), h('div', { class: 'grid2' }, btns), fb, next);
+    };
+    step();
+  },
+};
