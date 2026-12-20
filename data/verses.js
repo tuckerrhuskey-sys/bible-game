@@ -2,6 +2,37 @@
 // World English Bible (WEB), public domain.
 export const VERSE_TRANSLATION = 'World English Bible';
 export const VERSES = {
+ "1chronicles": {
+  "1:27": "Abram (also called Abraham).",
+  "2:15": "Ozem the sixth, David the seventh;",
+  "3:4": "six were born to him in Hebron; and he reigned there seven years and six months. He reigned thirty-three years in Jerusalem;",
+  "4:10": "Jabez called on the God of Israel, saying, “Oh that you would bless me indeed, and enlarge my border! May your hand be with me, and may you keep me from evil, that I may not cause pain!” God granted him that which he requested.",
+  "5:20": "They were helped against them, and the Hagrites were delivered into their hand, and all who were with them; for they cried to God in the battle, and he answered them, because they put their trust in him.",
+  "6:31": "These are they whom David set over the service of song in Yahweh’s house, after the ark came to rest there.",
+  "7:27": "Nun his son, and Joshua his son.",
+  "8:33": "Ner became the father of Kish. Kish became the father of Saul. Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal.",
+  "9:1": "So all Israel were listed by genealogies; and behold, they are written in the book of the kings of Israel. Judah was carried away captive to Babylon for their disobedience.",
+  "10:13": "So Saul died for his trespass which he committed against Yahweh, because of Yahweh’s word, which he didn’t keep; and also because he asked counsel of one who had a familiar spirit, to inquire,",
+  "11:9": "David grew greater and greater; for Yahweh of Armies was with him.",
+  "12:32": "Of the children of Issachar, men who had understanding of the times, to know what Israel ought to do, their heads were two hundred; and all their brothers were at their command.",
+  "13:3": "Also, let’s bring the ark of our God back to us again; for we didn’t seek it in the days of Saul.”",
+  "14:2": "David perceived that Yahweh had established him king over Israel; for his kingdom was exalted on high, for his people Israel’s sake.",
+  "15:15": "The children of the Levites bore God’s ark on their shoulders with its poles, as Moses commanded according to Yahweh’s word.",
+  "16:34": "Oh give thanks to Yahweh, for he is good, for his loving kindness endures forever.",
+  "17:14": "but I will settle him in my house and in my kingdom forever. His throne will be established forever.” ’ ”",
+  "18:13": "He put garrisons in Edom; and all the Edomites became servants to David. Yahweh gave victory to David wherever he went.",
+  "19:13": "Be courageous, and let’s be strong for our people and for the cities of our God. May Yahweh do that which seems good to him.”",
+  "20:8": "These were born to the giant in Gath; and they fell by the hand of David, and by the hand of his servants.",
+  "21:24": "King David said to Ornan, “No; but I will most certainly buy it for the full price. For I will not take that which is yours for Yahweh, nor offer a burnt offering that costs me nothing.”",
+  "22:13": "Then you will prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning Israel. Be strong and courageous. Don’t be afraid, and don’t be dismayed.",
+  "23:30": "and to stand every morning to thank and praise Yahweh, and likewise in the evening;",
+  "24:5": "Thus they were divided impartially by drawing lots; for there were princes of the sanctuary, and princes of God, both of the sons of Eleazar, and of the sons of Ithamar.",
+  "25:7": "The number of them, with their brothers who were instructed in singing to Yahweh, even all who were skillful, was two hundred eighty-eight.",
+  "26:5": "Ammiel the sixth, Issachar the seventh, and Peullethai the eighth; for God blessed him.",
+  "27:23": "But David didn’t take the number of them from twenty years old and under, because Yahweh had said he would increase Israel like the stars of the sky.",
+  "28:9": "You, Solomon my son, know the God of your father, and serve him with a perfect heart and with a willing mind; for Yahweh searches all hearts, and understands all the imaginations of the thoughts. If you seek him, he will be found by you; but if you forsake him, he will cast you off forever.",
+  "29:11": "Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and in the earth is yours. Yours is the kingdom, Yahweh, and you are exalted as head above all."
+ },
  "1kings": {
   "1:30": "most certainly as I swore to you by Yahweh, the God of Israel, saying, ‘Assuredly Solomon your son shall reign after me, and he shall sit on my throne in my place;’ I will most certainly do this today.”",
   "2:3": "and keep the instruction of Yahweh your God, to walk in his ways, to keep his statutes, his commandments, his ordinances, and his testimonies, according to that which is written in the law of Moses, that you may prosper in all that you do, and wherever you turn yourself.",
