@@ -7,7 +7,7 @@ const CORE = [
   'js/games/index.js', 'js/games/common.js', 'js/games/summary.js', 'js/games/quiz.js', 'js/games/typing.js',
   'js/games/flashcards.js', 'js/games/people.js', 'js/games/order.js', 'js/games/keyverse.js',
   'js/games/truefalse.js', 'js/games/chaptermatch.js',
-  'data/books.js', 'data/verses.js', 'data/helpers.js', 'data/books/genesis/deep1.js', 'data/books/genesis/deep2.js', 'data/books/genesis/deep3.js', 'data/books/genesis.js', 'data/books/genesis/part1.js', 'data/books/genesis/part2.js', 'data/books/ruth.js', 'data/books/mark.js',
+  'data/books.js', 'data/verses.js', 'data/helpers.js', 'data/books/genesis/deep1.js', 'data/books/genesis/deep2.js', 'data/books/genesis/deep3.js', 'data/books/genesis/deep4.js', 'data/books/genesis.js', 'data/books/genesis/part1.js', 'data/books/genesis/part2.js', 'data/books/ruth.js', 'data/books/mark.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 
