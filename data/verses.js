@@ -260,6 +260,18 @@ export const VERSES = {
   "39:43": "Moses saw all the work, and behold, they had done it as Yahweh had commanded. They had done so; and Moses blessed them.",
   "40:34": "Then the cloud covered the Tent of Meeting, and Yahweh’s glory filled the tabernacle."
  },
+ "ezra": {
+  "1:5": "Then the heads of fathers’ households of Judah and Benjamin, the priests, and the Levites, all whose spirit God had stirred to go up rose up to build Yahweh’s house which is in Jerusalem.",
+  "2:68": "Some of the heads of fathers’ households, when they came to Yahweh’s house which is in Jerusalem, offered willingly for God’s house to set it up in its place.",
+  "3:11": "They sang to one another in praising and giving thanks to Yahweh, “For he is good, for his loving kindness endures forever toward Israel.” All the people shouted with a great shout, when they praised Yahweh, because the foundation of Yahweh’s house had been laid.",
+  "4:24": "Then work stopped on God’s house which is at Jerusalem. It stopped until the second year of the reign of Darius king of Persia.",
+  "5:5": "But the eye of their God was on the elders of the Jews, and they didn’t make them cease, until the matter should come to Darius, and an answer should be returned by letter concerning it.",
+  "6:22": "and kept the feast of unleavened bread seven days with joy; because Yahweh had made them joyful, and had turned the heart of the king of Assyria to them, to strengthen their hands in the work of God, the God of Israel’s house.",
+  "7:10": "For Ezra had set his heart to seek Yahweh’s law, and to do it, and to teach statutes and ordinances in Israel.",
+  "8:22": "For I was ashamed to ask of the king a band of soldiers and horsemen to help us against the enemy on the way, because we had spoken to the king, saying, “The hand of our God is on all those who seek him, for good; but his power and his wrath is against all those who forsake him.”",
+  "9:6": "and I said, “My God, I am ashamed and blush to lift up my face to you, my God; for our iniquities have increased over our head, and our guiltiness has grown up to the heavens.",
+  "10:4": "Arise; for the matter belongs to you, and we are with you. Be courageous, and do it.”"
+ },
  "genesis": {
   "1:27": "God created man in his own image. In God’s image he created him; male and female he created them.",
   "2:7": "Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",

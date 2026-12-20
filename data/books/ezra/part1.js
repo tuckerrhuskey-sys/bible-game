@@ -77,7 +77,7 @@ export default {
       Q(2, 'Which priest is named with Zerubbabel?', 'Jeshua', ['Ezra', 'Hilkiah', 'Eli'], '2:2', ['jeshua', 'joshua']),
       Q(3, 'How many gold darics did they give?', '61,000', ['5,000', '100', '42,000'], '2:69', ['61000', '61,000']),
       Q(3, 'How many priestly garments were given?', '100', ['12', '200', '1,000'], '2:69', ['100', 'one hundred']),
-      Q(3, 'How many singing men and women came?', '200', ['128', '7,337', '50'], '2:65', ['200', 'two hundred']),
+      Q(3, 'How many singing men and women came along with the servants?', '200', ['128', '7,337', '50'], '2:65', ['200', 'two hundred']),
       Q(3, 'Which animals were most numerous?', 'Donkeys', ['Camels', 'Horses', 'Mules'], '2:67', ['donkeys']),
       Q(3, 'Whose descendants were the singers?', 'Asaph\'s', ['Heman\'s', 'Korah\'s', 'David\'s'], '2:41', ['asaph', 'asaphs']),
       Q(3, 'Which Gileadite\'s name was taken by a priestly family?', 'Barzillai', ['Jair', 'Jephthah', 'Gad'], '2:61', ['barzillai']),
