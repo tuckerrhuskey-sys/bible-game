@@ -3,6 +3,7 @@
 import part1 from './genesis/part1.js';
 import part2 from './genesis/part2.js';
 import deep1 from './genesis/deep1.js';
+import deep2 from './genesis/deep2.js';
 import { mergeDeep } from '../helpers.js';
 
 export default {
@@ -19,5 +20,5 @@ export default {
     keyVerse: '12:3',
   },
   // Base questions are Easy; deep files add Medium and Hard ones.
-  chapters: mergeDeep({ ...part1, ...part2 }, deep1),
+  chapters: mergeDeep({ ...part1, ...part2 }, deep1, deep2),
 };
