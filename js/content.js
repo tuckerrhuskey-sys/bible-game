@@ -36,7 +36,7 @@ export function chapterPack(bookId, content, n) {
     events: (c.events || []).map(([t, r]) => ({ t, r, ch: n })),
     people: (c.people || []).map(([name, did, r]) => ({ name, did, r, ch: n })),
     quiz: (c.quiz || []).map((q) => ({ ...tidyQuiz(q), ch: n })),
-    tf: (c.tf || []).map(([s, v, r]) => ({ s, v, r, ch: n })),
+    tf: (c.tf || []).map(([s, v, r, d]) => ({ s, v, r, d, ch: n })),
   };
 }
 
@@ -69,6 +69,16 @@ function dedupePeople(list) {
     return true;
   });
 }
+
+// Difficulty: every quiz/tf item has d = 1 (easy, default), 2 (medium) or 3 (hard).
+// A level includes everything at or below it. Falls back to the whole list if too few items match.
+const LEVEL_N = { easy: 1, medium: 2, hard: 3 };
+export function byLevel(items, level, min = 1) {
+  const n = LEVEL_N[level] || 2;
+  const out = items.filter((i) => (i.d || 1) <= n);
+  return out.length >= min ? out : items;
+}
+export const levelN = (level) => LEVEL_N[level] || 2;
 
 // "1:16" -> "Ruth 1:16". Book-level refs that already name a book are left as is.
 export const fullRef = (book, r) => (r ? (/^[1-3]?\s?[A-Za-z]/.test(r) ? r : `${book.name} ${r}`) : '');
