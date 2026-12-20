@@ -16,7 +16,7 @@ export const people = {
   scopes: ['chapter', 'book'],
   available: (p) => new Set(p.people.map((x) => x.name)).size >= 2,
   run(root, pack, finish) {
-    const set = pairs(pack, 6);
+    const set = pairs(pack, { easy: 4, medium: 5, hard: 7 }[pack.level] || 5);
     let selected = null, mistakes = 0, matched = 0;
     const left = set.map((p) => h('button', { class: 'mitem', 'data-name': p.name }, p.name));
     const right = shuffle(set).map((p) => h('button', { class: 'mitem', 'data-name': p.name }, p.did));

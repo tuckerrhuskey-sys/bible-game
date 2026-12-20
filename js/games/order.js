@@ -2,9 +2,14 @@ import { h, add, shuffle, sample } from '../util.js';
 import { refEl } from './common.js';
 
 function eventsFor(pack) {
-  if (pack.scope === 'chapter') return pack.events.slice(0, 7);
-  // Book: one event from each of up to 6 chapters, in story order.
-  const chs = sample(pack.chapters.filter((c) => c.events.length), 6).sort((a, b) => a.ch - b.ch);
+  const n = { easy: 4, medium: 6, hard: 9 }[pack.level] || 6;
+  if (pack.scope === 'chapter') {
+    // Keep a random subset, still in story order.
+    const keep = new Set(sample(pack.events.map((_, i) => i), n));
+    return pack.events.filter((_, i) => keep.has(i));
+  }
+  // Book: one event from each of up to n chapters, in story order.
+  const chs = sample(pack.chapters.filter((c) => c.events.length), n).sort((a, b) => a.ch - b.ch);
   return chs.map((c) => c.events[Math.floor(Math.random() * c.events.length)]);
 }
 

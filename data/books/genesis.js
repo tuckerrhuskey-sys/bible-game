@@ -2,6 +2,8 @@
 // Schema: see data/README.md
 import part1 from './genesis/part1.js';
 import part2 from './genesis/part2.js';
+import deep1 from './genesis/deep1.js';
+import { mergeDeep } from '../helpers.js';
 
 export default {
   id: 'genesis',
@@ -16,5 +18,6 @@ export default {
     fits: 'The first book of the Law (the Torah or Pentateuch). It sets up the whole Bible story; Exodus picks up with Israel growing into a nation in Egypt.',
     keyVerse: '12:3',
   },
-  chapters: { ...part1, ...part2 },
+  // Base questions are Easy; deep files add Medium and Hard ones.
+  chapters: mergeDeep({ ...part1, ...part2 }, deep1),
 };

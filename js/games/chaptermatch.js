@@ -10,14 +10,17 @@ export const chaptermatch = {
   available: (p) => p.chapters.filter((c) => c.events.length).length >= 2,
   run(root, pack, finish) {
     const chNums = pack.chapters.map((c) => c.ch);
-    const rounds = sample(pack.events, 10);
+    const rounds = sample(pack.events, { easy: 8, medium: 10, hard: 15 }[pack.level] || 10);
     let i = 0, score = 0;
     const step = () => {
       root.replaceChildren();
       const ev = rounds[i];
       // Mix in nearby chapters so it isn't too easy in long books.
-      const near = chNums.filter((n) => n !== ev.ch).sort((a, b) => Math.abs(a - ev.ch) - Math.abs(b - ev.ch));
-      const wrong = shuffle(near.slice(0, 6)).slice(0, Math.min(3, near.length));
+      // Easy: any chapters. Medium: nearby chapters. Hard: the closest neighbours.
+      const others = chNums.filter((n) => n !== ev.ch);
+      const near = others.slice().sort((a, b) => Math.abs(a - ev.ch) - Math.abs(b - ev.ch));
+      const from = pack.level === 'easy' ? shuffle(others) : pack.level === 'hard' ? near.slice(0, 3) : shuffle(near.slice(0, 8));
+      const wrong = from.slice(0, Math.min(3, others.length));
       const opts = shuffle([ev.ch, ...wrong]);
       const next = h('button', { class: 'btn', hidden: true, onclick: () => (++i < rounds.length ? step() : finish({ score, total: rounds.length, passed: score / rounds.length >= 0.8 })) }, i + 1 < rounds.length ? 'Next' : 'See results');
       const fb = h('div');

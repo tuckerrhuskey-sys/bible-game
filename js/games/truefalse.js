@@ -1,12 +1,13 @@
 import { h, add, shuffle, pick } from '../util.js';
 import { refEl } from './common.js';
+import { byLevel } from '../content.js';
 
 const SECONDS = 30;
 
 // Authored statements plus some made from the quiz and people lists.
 function statements(pack) {
-  const out = pack.tf.map((t) => ({ s: t.s, v: t.v, r: t.r }));
-  for (const q of pack.quiz) {
+  const out = byLevel(pack.tf, pack.level, 3).map((t) => ({ s: t.s, v: t.v, r: t.r }));
+  for (const q of byLevel(pack.quiz, pack.level, 3)) {
     if (!q.w.length) continue;
     const isTrue = Math.random() < 0.5;
     out.push({ s: `${q.q}  →  ${isTrue ? q.a : pick(q.w)}`, v: isTrue, r: q.r });
@@ -29,6 +30,7 @@ export const truefalse = {
   available: (p) => p.tf.length + p.quiz.length >= 5,
   run(root, pack, finish) {
     let deck = statements(pack);
+    const minAnswers = { easy: 5, medium: 8, hard: 12 }[pack.level] || 8;
     let idx = 0, right = 0, wrong = 0, left = SECONDS, over = false, started = false;
     const missed = [];
     const timer = h('div', { class: 'tf-timer' }, `${SECONDS}s`);
@@ -93,8 +95,8 @@ export const truefalse = {
       const total = right + wrong;
       finish({
         score: right, total,
-        passed: total >= 5 && right / total >= 0.8,
-        note: total < 5 ? 'Answer at least 5 to count.' : `${total} answered in ${SECONDS} seconds.`,
+        passed: total >= minAnswers && right / total >= 0.8,
+        note: total < minAnswers ? `Answer at least ${minAnswers} to count on ${pack.level}.` : `${total} answered in ${SECONDS} seconds.`,
         review: missed.slice(0, 8).map((m) => h('div', {}, `${m.v ? 'TRUE' : 'FALSE'}: ${m.s} `, refEl(pack, m.r))),
       });
     };

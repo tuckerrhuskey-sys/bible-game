@@ -1,13 +1,16 @@
 import { h, add, shuffle, sample } from '../util.js';
 import { refEl } from './common.js';
+import { byLevel } from '../content.js';
+
+const BOOK_COUNT = { easy: 12, medium: 20, hard: 30 };
 
 function cardsFor(pack) {
   const cards = [
-    ...pack.quiz.map((q) => ({ front: q.q, back: q.a, r: q.r })),
+    ...byLevel(pack.quiz, pack.level, 3).map((q) => ({ front: q.q, back: q.a, r: q.r })),
     ...pack.people.map((p) => ({ front: `${p.name}: what did they do here?`, back: p.did, r: p.r })),
   ];
   if (pack.keyVerse) cards.push({ front: `What is the key verse of ${pack.label}?`, back: pack.keyVerse.ref, r: pack.keyVerse.ref, refOnly: true });
-  return pack.scope === 'book' ? sample(cards, 20) : shuffle(cards);
+  return pack.scope === 'book' ? sample(cards, BOOK_COUNT[pack.level] || 20) : shuffle(cards);
 }
 
 export const flashcards = {

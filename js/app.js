@@ -96,10 +96,24 @@ async function testament(t) {
   }
 }
 
-function activityTile(href, g, done, name, desc) {
+// Easy / Medium / Hard switch. Changing it re-renders the current screen.
+function levelPicker() {
+  const cur = store.getLevel();
+  const hints = { easy: 'Fewer, simpler questions', medium: 'More detail, tougher choices', hard: 'Every question, typed answers, more blanks' };
+  return [
+    h('div', { class: 'levels', role: 'tablist', 'aria-label': 'Difficulty' }, store.LEVELS.map((l) =>
+      h('button', { class: l === cur ? 'on' : '', role: 'tab', 'aria-selected': String(l === cur), onclick: () => { const y = window.scrollY; store.setLevel(l); route({ keepScroll: true }).then(() => window.scrollTo(0, y)); } }, store.LEVEL_NAMES[l]))),
+    h('div', { class: 'levels-hint' }, hints[cur]),
+  ];
+}
+
+function activityTile(href, g, key, name, desc) {
+  const done = store.isDone(key);
+  const best = store.bestLevel(key);
   return h('a', { class: `tile ${done ? 'done' : ''}`, href },
     h('span', { class: 'icon' }, g.icon),
-    h('div', { class: 'body' }, h('div', { class: 'name' }, name || g.name), h('div', { class: 'sub' }, desc || g.desc)),
+    h('div', { class: 'body' }, h('div', { class: 'name' }, name || g.name), h('div', { class: 'sub' }, desc || g.desc),
+      best ? h('div', { class: 'lvl-done' }, `✓ Beaten on ${store.LEVEL_NAMES[best]}`) : null),
     h('span', { class: 'end' }, done ? h('span', { class: 'check' }, '✓') : '›'));
 }
 
@@ -121,6 +135,7 @@ async function bookPage(bookId) {
       Array.from({ length: book.chapters }, (_, i) => h('div', { class: 'chap empty' }, i + 1))));
     return;
   }
+  add(app, levelPicker());
   add(app, h('div', { class: 'section-title' }, 'Chapters'), h('div', { class: 'chapters' },
     Array.from({ length: book.chapters }, (_, i) => {
       const n = i + 1;
@@ -132,7 +147,7 @@ async function bookPage(bookId) {
   const pack = bookPack(bookId, content);
   add(app, h('div', { class: 'section-title' }, 'Whole-book games'),
     h('div', { class: 'list' }, BOOK_GAMES.filter((g) => g.available(pack)).map((g) =>
-      activityTile(`#/book/${bookId}/play/${g.id}`, g, store.isDone(store.bookKey(bookId, g.id)), g.bookName, g.bookDesc))));
+      activityTile(`#/book/${bookId}/play/${g.id}`, g, store.bookKey(bookId, g.id), g.bookName, g.bookDesc))));
 }
 
 async function chapterPage(bookId, n) {
@@ -146,8 +161,9 @@ async function chapterPage(bookId, n) {
   add(app, 
     h('div', { class: 'hero' }, h('h2', {}, pack.title), h('p', {}, `${done} of ${games.length} complete`)),
     bar(done / games.length),
+    levelPicker(),
     h('div', { class: 'note' }, '📖 ', h('strong', {}, `Read ${book.name} ${n} in your Bible first.`), ' This game is a study companion, not a replacement.'),
-    h('div', { class: 'list' }, games.map((g) => activityTile(`#/book/${bookId}/${n}/play/${g.id}`, g, store.isDone(store.chapterKey(bookId, n, g.id))))),
+    h('div', { class: 'list' }, games.map((g) => activityTile(`#/book/${bookId}/${n}/play/${g.id}`, g, store.chapterKey(bookId, n, g.id)))),
     h('div', { class: 'row', style: { marginTop: '8px' } },
       n > 1 && content.chapters[n - 1] ? h('a', { class: 'btn secondary', href: `#/book/${bookId}/${n - 1}` }, `‹ Chapter ${n - 1}`) : h('span'),
       n < book.chapters && content.chapters[n + 1] ? h('a', { class: 'btn secondary', href: `#/book/${bookId}/${n + 1}` }, `Chapter ${n + 1} ›`) : h('span')),
@@ -159,13 +175,16 @@ async function play(bookId, n, gameId) {
   const content = await loadBook(bookId);
   const game = gameById(gameId);
   if (!book || !content || !game) return notFound();
-  const pack = n ? chapterPack(bookId, content, n) : bookPack(bookId, content);
-  if (!pack || !game.available(pack)) return notFound();
+  const base = n ? chapterPack(bookId, content, n) : bookPack(bookId, content);
+  if (!base || !game.available(base)) return notFound();
+  const level = store.getLevel();
+  const pack = { ...base, level };
   const backTo = n ? `#/book/${bookId}/${n}` : `#/book/${bookId}`;
   const key = n ? store.chapterKey(bookId, n, gameId) : store.bookKey(bookId, gameId);
   const list = (n ? CHAPTER_GAMES : BOOK_GAMES).filter((g) => g.available(pack));
   const name = !n && game.bookName ? game.bookName : game.name;
   setHeader(`${pack.label} · ${name}`, backTo);
+  add(app, h('div', { class: 'levels-hint', style: { margin: '0 0 8px' } }, `${store.LEVEL_NAMES[level]} level · change it on the ${n ? 'chapter' : 'book'} page`));
 
   const stage = h('div');
   add(app, stage);
@@ -186,14 +205,17 @@ async function play(bookId, n, gameId) {
       h('div', { class: 'result' },
         h('div', { class: 'score' }, scored ? `${res.score}/${res.total}` : (res.passed ? '✓' : '…')),
         h('div', { class: 'msg' }, res.passed
-          ? (scored ? `${pct}%. Nice work! Marked complete.` : 'Marked complete.')
-          : `${pct}%. Get 80% or better to check this off.`),
+          ? (scored ? `${pct}%. Nice work! Beaten on ${store.LEVEL_NAMES[level]}.` : `Beaten on ${store.LEVEL_NAMES[level]}.`)
+          : (scored ? `${pct}%. Get 80% or better to check this off on ${store.LEVEL_NAMES[level]}.` : 'Not checked off yet. Try again!')),
         res.note ? h('div', { class: 'msg' }, res.note) : null),
       res.review?.length ? h('div', { class: 'card' }, h('h3', {}, 'Review these'), res.review) : null,
       h('button', { class: 'btn', onclick: start }, '↻ Play again'),
       nextGame ? h('a', { class: 'btn secondary', href: n ? `#/book/${bookId}/${n}/play/${nextGame.id}` : `#/book/${bookId}/play/${nextGame.id}` }, `Next: ${!n && nextGame.bookName ? nextGame.bookName : nextGame.name} ›`) : null,
       h('a', { class: 'btn secondary', href: backTo }, n ? `Back to ${pack.label}` : `Back to ${book.name}`),
     );
+    if (res.passed && level !== 'hard' && !nextGame) {
+      add(stage, h('div', { class: 'note' }, `Everything here is beaten on ${store.LEVEL_NAMES[level]}. Ready for a challenge? Switch to ${level === 'easy' ? 'Medium' : 'Hard'} on the ${n ? 'chapter' : 'book'} page.`));
+    }
     if (rec.done && n && !nextGame && content.chapters[n + 1]) {
       add(stage, h('div', { class: 'note' }, `🎉 ${pack.label} complete! When you're ready, read ${book.name} ${n + 1} in your Bible.`),
         h('a', { class: 'btn', href: `#/book/${bookId}/${n + 1}` }, `Go to ${book.name} ${n + 1} ›`));
@@ -228,11 +250,11 @@ function notFound() {
 
 // ---------- router ----------
 let cleanup = null;
-async function route() {
+async function route({ keepScroll = false } = {}) {
   cleanup?.();
   cleanup = null;
   app.replaceChildren();
-  window.scrollTo(0, 0);
+  if (!keepScroll) window.scrollTo(0, 0);
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   try {
     if (!parts.length) return home();
@@ -252,7 +274,7 @@ async function route() {
     app.replaceChildren(h('div', { class: 'note' }, 'Something went wrong loading this page. ', h('a', { href: '#/' }, 'Go home')));
   }
 }
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => route());
 route();
 
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
