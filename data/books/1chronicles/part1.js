@@ -335,14 +335,14 @@ export default {
       Q(3, 'Who was Merib-baal\'s son?', 'Micah', ['Jonathan', 'Ahaz', 'Kish'], '8:34', ['micah']),
       Q(3, 'What were the sons of Ulam known as?', 'Mighty archers', ['Skilled singers', 'Priests', 'Potters'], '8:40', [], true),
       Q(3, 'How many sons and grandsons did Ulam\'s sons have?', '150', ['70', '42', '12'], '8:40', ['150', 'one hundred fifty']),
-      Q(3, 'Which famous judge from Benjamin is mentioned by his family?', 'Ehud', ['Gideon', 'Samson', 'Deborah'], '8:6', ['ehud']),
+      Q(3, 'Whose sons were heads of families in Geba?', 'Ehud', ['Gideon', 'Samson', 'Kish'], '8:6', ['ehud']),
       Q(3, 'Which two towns did the sons of Elpaal build?', 'Ono and Lod', ['Gath and Ekron', 'Bethel and Ai', 'Gibeon and Ramah'], '8:12', [], true),
     ],
     tf: [
       T(1, 'Saul was from the tribe of Benjamin.', true, '8:33'),
       T(2, 'Saul had a son named Abinadab.', true, '8:33'),
       T(2, 'Jonathan had no children.', false, '8:34'),
-      T(3, 'Some Benjamites lived in Jerusalem with their relatives.', true, '8:28'),
+      T(3, 'Some Benjamites lived in Jerusalem with their relatives.', true, '8:32'),
     ],
   },
   9: {
