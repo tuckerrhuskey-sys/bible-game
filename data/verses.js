@@ -2,6 +2,31 @@
 // World English Bible (WEB), public domain.
 export const VERSE_TRANSLATION = 'World English Bible';
 export const VERSES = {
+ "1kings": {
+  "1:30": "most certainly as I swore to you by Yahweh, the God of Israel, saying, ‘Assuredly Solomon your son shall reign after me, and he shall sit on my throne in my place;’ I will most certainly do this today.”",
+  "2:3": "and keep the instruction of Yahweh your God, to walk in his ways, to keep his statutes, his commandments, his ordinances, and his testimonies, according to that which is written in the law of Moses, that you may prosper in all that you do, and wherever you turn yourself.",
+  "3:9": "Give your servant therefore an understanding heart to judge your people, that I may discern between good and evil; for who is able to judge this great people of yours?”",
+  "4:29": "God gave Solomon abundant wisdom and understanding, and very great understanding, even as the sand that is on the seashore.",
+  "5:5": "Behold, I intend to build a house for the name of Yahweh my God, as Yahweh spoke to David my father, saying, ‘Your son, whom I will set on your throne in your place shall build the house for my name.’",
+  "6:13": "I will dwell among the children of Israel, and will not forsake my people Israel.”",
+  "7:51": "Thus all the work that king Solomon did in Yahweh’s house was finished. Solomon brought in the things which David his father had dedicated, the silver, the gold, and the vessels, and put them in the treasuries of Yahweh’s house.",
+  "8:27": "But will God in very deed dwell on the earth? Behold, heaven and the heaven of heavens can’t contain you; how much less this house that I have built!",
+  "9:4": "As for you, if you will walk before me, as David your father walked, in integrity of heart, and in uprightness, to do according to all that I have commanded you, and will keep my statutes and my ordinances;",
+  "10:9": "Blessed is Yahweh your God, who delighted in you, to set you on the throne of Israel. Because Yahweh loved Israel forever, therefore he made you king, to do justice and righteousness.”",
+  "11:4": "When Solomon was old, his wives turned away his heart after other gods; and his heart was not perfect with Yahweh his God, as the heart of David his father was.",
+  "12:7": "They replied, “If you will be a servant to this people today, and will serve them, and answer them with good words, then they will be your servants forever.”",
+  "13:2": "He cried against the altar by Yahweh’s word, and said, “Altar! Altar! Yahweh says: ‘Behold, a son will be born to David’s house, Josiah by name. On you he will sacrifice the priests of the high places who burn incense on you, and they will burn men’s bones on you.’ ”",
+  "14:8": "and tore the kingdom away from David’s house, and gave it you; and yet you have not been as my servant David, who kept my commandments, and who followed me with all his heart, to do that only which was right in my eyes,",
+  "15:11": "Asa did that which was right in Yahweh’s eyes, as David his father did.",
+  "16:30": "Ahab the son of Omri did that which was evil in Yahweh’s sight above all that were before him.",
+  "17:24": "The woman said to Elijah, “Now I know that you are a man of God, and that Yahweh’s word in your mouth is truth.”",
+  "18:21": "Elijah came near to all the people, and said, “How long will you waver between the two sides? If Yahweh is God, follow him; but if Baal, then follow him.” The people didn’t say a word.",
+  "18:39": "When all the people saw it, they fell on their faces. They said, “Yahweh, he is God! Yahweh, he is God!”",
+  "19:12": "After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice.",
+  "20:28": "A man of God came near and spoke to the king of Israel, and said, “Yahweh says, ‘Because the Syrians have said, “Yahweh is a god of the hills, but he is not a god of the valleys;” therefore I will deliver all this great multitude into your hand, and you shall know that I am Yahweh.’ ”",
+  "21:19": "You shall speak to him, saying, ‘Yahweh says, “Have you killed and also taken possession?” ’ You shall speak to him, saying, ‘Yahweh says, “In the place where dogs licked the blood of Naboth, dogs will lick your blood, even yours.” ’ ”",
+  "22:14": "Micaiah said, “As Yahweh lives, what Yahweh says to me, that I will speak.”"
+ },
  "1samuel": {
   "1:27": "I prayed for this child, and Yahweh has given me my petition which I asked of him.",
   "2:30": "“Therefore Yahweh, the God of Israel, says, ‘I said indeed that your house and the house of your father should walk before me forever.’ But now Yahweh says, ‘Far be it from me; for those who honor me I will honor, and those who despise me will be cursed.",
