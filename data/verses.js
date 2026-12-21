@@ -425,6 +425,11 @@ export const VERSES = {
   "49:10": "The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. To him will the obedience of the peoples be.",
   "50:20": "As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today."
  },
+ "habakkuk": {
+  "1:5": "“Look among the nations, watch, and wonder marvelously; for I am working a work in your days, which you will not believe though it is told you.",
+  "2:4": "Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith.",
+  "3:18": "yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!"
+ },
  "hosea": {
   "1:10": "Yet the number of the children of Israel will be as the sand of the sea, which can’t be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
   "2:19": "I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion.",
