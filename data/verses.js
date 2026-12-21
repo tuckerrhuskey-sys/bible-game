@@ -1103,6 +1103,24 @@ export const VERSES = {
   "149:4": "For Yahweh takes pleasure in his people. He crowns the humble with salvation.",
   "150:6": "Let everything that has breath praise Yah! Praise Yah!"
  },
+ "romans": {
+  "1:16": "For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.",
+  "2:4": "Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?",
+  "3:23": "for all have sinned, and fall short of the glory of God;",
+  "4:3": "For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.”",
+  "5:8": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+  "6:23": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+  "7:24": "What a wretched man I am! Who will deliver me out of the body of this death?",
+  "8:28": "We know that all things work together for good for those who love God, for those who are called according to his purpose.",
+  "9:16": "So then it is not of him who wills, nor of him who runs, but of God who has mercy.",
+  "10:9": "that if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved.",
+  "11:33": "Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!",
+  "12:2": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+  "13:10": "Love doesn’t harm a neighbor. Love therefore is the fulfillment of the law.",
+  "14:17": "for God’s Kingdom is not eating and drinking, but righteousness, peace, and joy in the Holy Spirit.",
+  "15:13": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit.",
+  "16:20": "And the God of peace will quickly crush Satan under your feet. The grace of our Lord Jesus Christ be with you."
+ },
  "ruth": {
   "1:16": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
   "2:12": "May Yahweh repay your work, and a full reward be given to you from Yahweh, the God of Israel, under whose wings you have come to take refuge.”",
