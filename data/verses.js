@@ -182,6 +182,20 @@ export const VERSES = {
   "23:5": "Isn’t my house so with God? Yet he has made with me an everlasting covenant, ordered in all things, and sure, for it is all my salvation, and all my desire, although he doesn’t make it grow.",
   "24:24": "The king said to Araunah, “No; but I will most certainly buy it from you for a price. I will not offer burnt offerings to Yahweh my God which cost me nothing.” So David bought the threshing floor and the oxen for fifty shekels of silver."
  },
+ "daniel": {
+  "1:8": "But Daniel purposed in his heart that he would not defile himself with the king’s dainties, nor with the wine which he drank. Therefore he requested of the prince of the eunuchs that he might not defile himself.",
+  "2:44": "“In the days of those kings the God of heaven will set up a kingdom which will never be destroyed, nor will its sovereignty be left to another people; but it will break in pieces and consume all these kingdoms, and it will stand forever.",
+  "3:17": "If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king.",
+  "4:37": "Now I, Nebuchadnezzar, praise and extol and honor the King of heaven; for all his works are truth, and his ways justice; and those who walk in pride he is able to abase.",
+  "5:27": "TEKEL: you are weighed in the balances, and are found wanting.",
+  "6:22": "My God has sent his angel, and has shut the lions’ mouths, and they have not hurt me; because as before him innocence was found in me; and also before you, O king, I have done no harm.”",
+  "7:14": "Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him. His dominion is an everlasting dominion, which will not pass away, and his kingdom that which will not be destroyed.",
+  "8:21": "The rough male goat is the king of Greece. The great horn that is between his eyes is the first king.",
+  "9:19": "Lord, hear. Lord, forgive. Lord, listen and do. Don’t defer, for your own sake, my God, because your city and your people are called by your name.”",
+  "10:12": "Then he said to me, “Don’t be afraid, Daniel; for from the first day that you set your heart to understand, and to humble yourself before your God, your words were heard. I have come for your words’ sake.",
+  "11:32": "He will corrupt those who do wickedly against the covenant by flatteries; but the people who know their God will be strong, and take action.",
+  "12:2": "Many of those who sleep in the dust of the earth will awake, some to everlasting life, and some to shame and everlasting contempt."
+ },
  "deuteronomy": {
   "1:30": "Yahweh your God, who goes before you, he will fight for you, according to all that he did for you in Egypt before your eyes,",
   "2:7": "For Yahweh your God has blessed you in all the work of your hands. He has known your walking through this great wilderness. These forty years, Yahweh your God has been with you. You have lacked nothing.",
