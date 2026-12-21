@@ -723,6 +723,15 @@ export const VERSES = {
   "15:39": "When the centurion, who stood by opposite him, saw that he cried out like this and breathed his last, he said, “Truly this man was the Son of God!”",
   "16:6": "He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here. Behold, the place where they laid him!"
  },
+ "micah": {
+  "1:3": "For, behold, Yahweh comes out of his place, and will come down and tread on the high places of the earth.",
+  "2:13": "He who breaks open the way goes up before them. They break through the gate, and go out. And their king passes on before them, with Yahweh at their head.",
+  "3:8": "But as for me, I am full of power by Yahweh’s Spirit, and of judgment, and of might, to declare to Jacob his disobedience, and to Israel his sin.",
+  "4:3": "and he will judge between many peoples, and will decide concerning strong nations afar off. They will beat their swords into plowshares, and their spears into pruning hooks. Nation will not lift up sword against nation, neither will they learn war any more.",
+  "5:2": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel; whose goings out are from of old, from ancient times.",
+  "6:8": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
+  "7:18": "Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness."
+ },
  "nehemiah": {
   "1:4": "When I heard these words, I sat down and wept, and mourned several days; and I fasted and prayed before the God of heaven,",
   "2:20": "Then I answered them, and said to them, “The God of heaven will prosper us. Therefore we, his servants, will arise and build; but you have no portion, nor right, nor memorial, in Jerusalem.”",
