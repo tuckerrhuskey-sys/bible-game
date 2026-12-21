@@ -732,6 +732,11 @@ export const VERSES = {
   "6:8": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
   "7:18": "Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness."
  },
+ "nahum": {
+  "1:7": "Yahweh is good, a stronghold in the day of trouble; and he knows those who take refuge in him.",
+  "2:13": "“Behold, I am against you,” says Yahweh of Armies, “and I will burn her chariots in the smoke, and the sword will devour your young lions; and I will cut off your prey from the earth, and the voice of your messengers will no longer be heard.”",
+  "3:19": "There is no healing your wound, for your injury is fatal. All who hear the report of you clap their hands over you; for who hasn’t felt your endless cruelty?"
+ },
  "nehemiah": {
   "1:4": "When I heard these words, I sat down and wept, and mourned several days; and I fasted and prayed before the God of heaven,",
   "2:20": "Then I answered them, and said to them, “The God of heaven will prosper us. Therefore we, his servants, will arise and build; but you have no portion, nor right, nor memorial, in Jerusalem.”",
