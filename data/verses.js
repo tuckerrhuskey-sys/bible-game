@@ -998,5 +998,10 @@ export const VERSES = {
   "6:3": "I am my beloved’s, and my beloved is mine. He browses among the lilies.",
   "7:10": "I am my beloved’s. His desire is toward me.",
   "8:7": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned."
+ },
+ "zephaniah": {
+  "1:14": "The great day of Yahweh is near. It is near, and hurries greatly, the voice of the day of Yahweh. The mighty man cries there bitterly.",
+  "2:3": "Seek Yahweh, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of Yahweh’s anger.",
+  "3:17": "Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing."
  }
 };
