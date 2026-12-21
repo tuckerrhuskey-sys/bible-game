@@ -33,6 +33,24 @@ export const VERSES = {
   "28:9": "You, Solomon my son, know the God of your father, and serve him with a perfect heart and with a willing mind; for Yahweh searches all hearts, and understands all the imaginations of the thoughts. If you seek him, he will be found by you; but if you forsake him, he will cast you off forever.",
   "29:11": "Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and in the earth is yours. Yours is the kingdom, Yahweh, and you are exalted as head above all."
  },
+ "1corinthians": {
+  "1:18": "For the word of the cross is foolishness to those who are dying, but to us who are being saved it is the power of God.",
+  "2:2": "For I determined not to know anything among you except Jesus Christ and him crucified.",
+  "3:11": "For no one can lay any other foundation than that which has been laid, which is Jesus Christ.",
+  "4:2": "Here, moreover, it is required of stewards that they be found faithful.",
+  "5:7": "Purge out the old yeast, that you may be a new lump, even as you are unleavened. For indeed Christ, our Passover, has been sacrificed in our place.",
+  "6:19": "Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own,",
+  "7:17": "Only, as the Lord has distributed to each man, as God has called each, so let him walk. So I command in all the assemblies.",
+  "8:1": "Now concerning things sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.",
+  "9:22": "To the weak I became as weak, that I might gain the weak. I have become all things to all men, that I may by all means save some.",
+  "10:13": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.",
+  "11:26": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes.",
+  "12:27": "Now you are the body of Christ, and members individually.",
+  "13:13": "But now faith, hope, and love remain—these three. The greatest of these is love.",
+  "14:40": "Let all things be done decently and in order.",
+  "15:3": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures,",
+  "16:14": "Let all that you do be done in love."
+ },
  "1kings": {
   "1:30": "most certainly as I swore to you by Yahweh, the God of Israel, saying, ‘Assuredly Solomon your son shall reign after me, and he shall sit on my throne in my place;’ I will most certainly do this today.”",
   "2:3": "and keep the instruction of Yahweh your God, to walk in his ways, to keep his statutes, his commandments, his ordinances, and his testimonies, according to that which is written in the law of Moses, that you may prosper in all that you do, and wherever you turn yourself.",
