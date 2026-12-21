@@ -565,6 +565,13 @@ export const VERSES = {
   "20:28": "and Phinehas, the son of Eleazar, the son of Aaron, stood before it in those days), saying, “Shall I yet again go out to battle against the children of Benjamin my brother, or shall I cease?” Yahweh said, “Go up; for tomorrow I will deliver him into your hand.”",
   "21:25": "In those days there was no king in Israel. Everyone did that which was right in his own eyes."
  },
+ "lamentations": {
+  "1:12": "“Is it nothing to you, all you who pass by? Look, and see if there is any sorrow like my sorrow, which is brought on me, with which Yahweh has afflicted me in the day of his fierce anger.",
+  "2:17": "Yahweh has done that which he planned. He has fulfilled his word that he commanded in the days of old. He has thrown down, and has not pitied. He has caused the enemy to rejoice over you. He has exalted the horn of your adversaries.",
+  "3:22": "It is because of Yahweh’s loving kindnesses that we are not consumed, because his compassion doesn’t fail.",
+  "4:22": "The punishment of your iniquity is accomplished, daughter of Zion. He will no more carry you away into captivity. He will visit your iniquity, daughter of Edom. He will uncover your sins.",
+  "5:21": "Turn us to yourself, Yahweh, and we will be turned. Renew our days as of old."
+ },
  "leviticus": {
   "1:4": "He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.",
   "2:13": "Every offering of your meal offering you shall season with salt. You shall not allow the salt of the covenant of your God to be lacking from your meal offering. With all your offerings you shall offer salt.",
