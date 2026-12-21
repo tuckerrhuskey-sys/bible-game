@@ -967,6 +967,13 @@ export const VERSES = {
  "obadiah": {
   "1:15": "For the day of Yahweh is near all the nations! As you have done, it will be done to you. Your deeds will return upon your own head."
  },
+ "philippians": {
+  "1:21": "For to me to live is Christ, and to die is gain.",
+  "2:5": "Have this in your mind, which was also in Christ Jesus,",
+  "3:14": "I press on toward the goal for the prize of the high calling of God in Christ Jesus.",
+  "4:4": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+  "4:13": "I can do all things through Christ, who strengthens me."
+ },
  "proverbs": {
   "1:7": "The fear of Yahweh is the beginning of knowledge; but the foolish despise wisdom and instruction.",
   "2:6": "For Yahweh gives wisdom. Out of his mouth comes knowledge and understanding.",
