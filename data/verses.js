@@ -414,6 +414,22 @@ export const VERSES = {
   "49:10": "The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. To him will the obedience of the peoples be.",
   "50:20": "As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today."
  },
+ "hosea": {
+  "1:10": "Yet the number of the children of Israel will be as the sand of the sea, which can’t be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
+  "2:19": "I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion.",
+  "3:1": "Yahweh said to me, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods, and love cakes of raisins.”",
+  "4:6": "My people are destroyed for lack of knowledge. Because you have rejected knowledge, I will also reject you, that you may be no priest to me. Because you have forgotten your God’s law, I will also forget your children.",
+  "5:15": "I will go and return to my place, until they acknowledge their offense, and seek my face. In their affliction they will seek me earnestly.”",
+  "6:6": "For I desire mercy, and not sacrifice; and the knowledge of God more than burnt offerings.",
+  "7:11": "“Ephraim is like an easily deceived dove, without understanding. They call to Egypt. They go to Assyria.",
+  "8:7": "For they sow the wind, and they will reap the whirlwind. He has no standing grain. The stalk will yield no head. If it does yield, strangers will swallow it up.",
+  "9:17": "My God will cast them away, because they didn’t listen to him; and they will be wanderers among the nations.",
+  "10:12": "Sow to yourselves in righteousness, reap according to kindness. Break up your fallow ground; for it is time to seek Yahweh, until he comes and rains righteousness on you.",
+  "11:8": "“How can I give you up, Ephraim? How can I hand you over, Israel? How can I make you like Admah? How can I make you like Zeboiim? My heart is turned within me, my compassion is aroused.",
+  "12:6": "Therefore turn to your God. Keep kindness and justice, and wait continually for your God.",
+  "13:14": "I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.",
+  "14:4": "“I will heal their waywardness. I will love them freely; for my anger is turned away from him."
+ },
  "isaiah": {
   "1:18": "“Come now, and let’s reason together,” says Yahweh: “Though your sins are as scarlet, they shall be as white as snow. Though they are red like crimson, they shall be as wool.",
   "2:4": "He will judge between the nations, and will decide concerning many peoples. They shall beat their swords into plowshares, and their spears into pruning hooks. Nation shall not lift up sword against nation, neither shall they learn war any more.",
