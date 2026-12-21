@@ -770,6 +770,9 @@ export const VERSES = {
   "35:34": "You shall not defile the land which you inhabit, where I dwell; for I, Yahweh, dwell among the children of Israel.’ ”",
   "36:7": "So shall no inheritance of the children of Israel move from tribe to tribe; for the children of Israel shall all keep the inheritance of the tribe of his fathers."
  },
+ "obadiah": {
+  "1:15": "For the day of Yahweh is near all the nations! As you have done, it will be done to you. Your deeds will return upon your own head."
+ },
  "proverbs": {
   "1:7": "The fear of Yahweh is the beginning of knowledge; but the foolish despise wisdom and instruction.",
   "2:6": "For Yahweh gives wisdom. Out of his mouth comes knowledge and understanding.",
