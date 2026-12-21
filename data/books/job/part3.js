@@ -16,6 +16,7 @@ export default {
     ],
     people: [
       ['Eliphaz the Temanite', 'Falsely accused Job of cruelty to the poor', '22:6–9'],
+      ['Job', 'Told to acquaint himself with God and be at peace', '22:21'],
     ],
     quiz: [
       Q(1, 'Who speaks in chapter 22?', 'Eliphaz', ['Bildad', 'Zophar', 'Elihu'], '22:1', ['eliphaz']),
@@ -55,6 +56,7 @@ export default {
     ],
     people: [
       ['Job', 'Trusted that testing would refine him like gold', '23:10'],
+      ['God', 'Whom Job longed to find so he could plead his case', '23:3'],
     ],
     quiz: [
       Q(1, 'What did Job wish he knew?', 'Where to find God', ['Why he was born', 'Who his friends were', 'When he would die'], '23:3', [], true),
@@ -134,6 +136,7 @@ export default {
     ],
     people: [
       ['Bildad the Shuhite', 'Gave a short final speech about man\'s lowliness', '25:6'],
+      ['God', 'Has dominion and fear; makes peace in his high places', '25:2'],
     ],
     quiz: [
       Q(1, 'Who speaks in chapter 25?', 'Bildad', ['Zophar', 'Eliphaz', 'Elihu'], '25:1', ['bildad']),
@@ -170,6 +173,7 @@ export default {
     ],
     people: [
       ['Job', 'Described God\'s power and mystery', '26:14'],
+      ['Bildad', 'Mocked by Job: "How have you helped him who is without power!"', '26:2'],
     ],
     quiz: [
       Q(1, 'What did Job say God hangs the earth on?', 'Nothing', ['Pillars', 'A giant', 'The sea'], '26:7', ['nothing']),
@@ -209,6 +213,7 @@ export default {
     ],
     people: [
       ['Job', 'Refused to let go of his integrity', '27:5'],
+      ['The wicked', 'Whose portion from God Job described', '27:13'],
     ],
     quiz: [
       Q(1, 'What did Job refuse to put away until he died?', 'His integrity', ['His wealth', 'His friends', 'His sackcloth'], '27:5', ['integrity', 'his integrity']),
@@ -292,6 +297,7 @@ export default {
     ],
     people: [
       ['Job', 'Once honored and generous to the needy', '29:12–16'],
+      ['Princes and nobles', 'Fell silent and covered their mouths when Job spoke', '29:9'],
     ],
     quiz: [
       Q(1, 'What does Job remember in chapter 29?', 'His happy, honored past', ['His childhood games', 'The flood', 'His trip to Egypt'], '29:2', [], true),

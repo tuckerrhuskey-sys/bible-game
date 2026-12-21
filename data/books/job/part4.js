@@ -142,6 +142,7 @@ export default {
     ],
     people: [
       ['Elihu', 'Said God gives songs in the night', '35:10'],
+      ['Job', 'Whom Elihu said claimed to be more righteous than God', '35:2'],
     ],
     quiz: [
       Q(1, 'What did Elihu tell Job to look at?', 'The skies', ['The sea', 'His friends', 'His sores'], '35:5', ['the skies', 'skies', 'heavens']),
@@ -182,6 +183,7 @@ export default {
     ],
     people: [
       ['Elihu', 'Said God uses suffering to teach', '36:15'],
+      ['Job', 'Told God would lead him out of distress to a wide place', '36:16'],
     ],
     quiz: [
       Q(1, 'What did Elihu say God doesn\'t despise?', 'Anyone', ['The rich only', 'Kings', 'Animals'], '36:5', ['anyone']),
@@ -221,6 +223,7 @@ export default {
     ],
     people: [
       ['Elihu', 'Pointed Job to God\'s wondrous works', '37:14'],
+      ['God', 'Thunders marvelously with his voice', '37:5'],
     ],
     quiz: [
       Q(1, 'What did Elihu say God thunders with?', 'His voice', ['A drum', 'An army', 'The sea'], '37:5', ['his voice', 'voice']),

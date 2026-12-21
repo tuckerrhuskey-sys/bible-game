@@ -108,6 +108,7 @@ export default {
     ],
     people: [
       ['Job', 'Poured out his grief and wished he had not been born', '3:1'],
+      ['God', 'Had hedged Job in, so Job asked why light is given to the miserable', '3:23'],
     ],
     quiz: [
       Q(1, 'What did Job curse when he finally spoke?', 'The day he was born', ['God', 'His friends', 'His wife'], '3:1', [], true),
@@ -188,6 +189,7 @@ export default {
     ],
     people: [
       ['Eliphaz the Temanite', 'Told Job to accept God\'s discipline', '5:17'],
+      ['Job', 'Urged by Eliphaz to seek God and commit his cause to him', '5:8'],
     ],
     quiz: [
       Q(1, 'Complete it: "Man is born to trouble, as the ____ fly upward."', 'Sparks', ['Birds', 'Clouds', 'Arrows'], '5:7', ['sparks']),

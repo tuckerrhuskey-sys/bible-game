@@ -17,6 +17,7 @@ export default {
     ],
     people: [
       ['Zophar the Naamathite', 'Third friend; harshest in accusing Job', '11:6'],
+      ['Job', 'Told that God was exacting less than his guilt deserved', '11:6'],
     ],
     quiz: [
       Q(1, 'Which friend speaks in chapter 11?', 'Zophar', ['Eliphaz', 'Bildad', 'Elihu'], '11:1', ['zophar']),
@@ -56,6 +57,7 @@ export default {
     ],
     people: [
       ['Job', 'Insisted he understood God\'s power as well as his friends', '12:3'],
+      ['Job\'s friends', 'Mocked by Job: "wisdom will die with you"', '12:2'],
     ],
     quiz: [
       Q(1, 'What did Job sarcastically say would die with his friends?', 'Wisdom', ['Kindness', 'Their wealth', 'Their names'], '12:2', ['wisdom']),
@@ -137,6 +139,7 @@ export default {
     ],
     people: [
       ['Job', 'Asked whether a man can live again', '14:14'],
+      ['God', 'Asked by Job to hide him in Sheol until his wrath passed', '14:13'],
     ],
     quiz: [
       Q(1, 'How did Job describe man\'s days?', 'Few days and full of trouble', ['Long and happy', 'Endless', 'Easy'], '14:1', [], true),
@@ -176,6 +179,7 @@ export default {
     ],
     people: [
       ['Eliphaz the Temanite', 'Spoke a second, harsher speech', '15:1'],
+      ['Job', 'Accused of doing away with the fear of God', '15:4'],
     ],
     quiz: [
       Q(1, 'Who speaks in chapter 15?', 'Eliphaz', ['Bildad', 'Zophar', 'God'], '15:1', ['eliphaz']),
@@ -255,6 +259,7 @@ export default {
     ],
     people: [
       ['Job', 'Held on though his hope seemed gone', '17:15'],
+      ['Job\'s friends', 'Among whom Job could not find one wise man', '17:10'],
     ],
     quiz: [
       Q(1, 'What did Job say was ready for him?', 'The grave', ['A feast', 'A throne', 'His friends'], '17:1', ['the grave', 'grave']),
@@ -294,6 +299,7 @@ export default {
     ],
     people: [
       ['Bildad the Shuhite', 'Described the terrible end of the wicked', '18:5'],
+      ['Job', 'Rebuked by Bildad for counting the friends as animals', '18:3'],
     ],
     quiz: [
       Q(1, 'Who speaks in chapter 18?', 'Bildad', ['Eliphaz', 'Zophar', 'Job'], '18:1', ['bildad']),
@@ -378,6 +384,7 @@ export default {
     ],
     people: [
       ['Zophar the Naamathite', 'Said the wicked always fall quickly', '20:5'],
+      ['Job', 'Whose rebuke Zophar felt put him to shame', '20:3'],
     ],
     quiz: [
       Q(1, 'Who speaks in chapter 20?', 'Zophar', ['Bildad', 'Eliphaz', 'Elihu'], '20:1', ['zophar']),
@@ -418,6 +425,7 @@ export default {
     ],
     people: [
       ['Job', 'Pointed out that the wicked often prosper', '21:7'],
+      ['Job\'s friends', 'Asked to listen closely; that would be their comfort', '21:2'],
     ],
     quiz: [
       Q(1, 'What big question did Job ask in chapter 21?', 'Why do the wicked prosper?', ['Why was I born?', 'Where is my Redeemer?', 'Who made the stars?'], '21:7', [], true),
