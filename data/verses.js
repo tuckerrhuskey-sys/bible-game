@@ -436,6 +436,14 @@ export const VERSES = {
   "9:6": "and I said, “My God, I am ashamed and blush to lift up my face to you, my God; for our iniquities have increased over our head, and our guiltiness has grown up to the heavens.",
   "10:4": "Arise; for the matter belongs to you, and we are with you. Be courageous, and do it.”"
  },
+ "galatians": {
+  "1:10": "For am I now seeking the favor of men, or of God? Or am I striving to please men? For if I were still pleasing men, I wouldn’t be a servant of Christ.",
+  "2:20": "I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me, and gave himself up for me.",
+  "3:28": "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus.",
+  "4:4": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law,",
+  "5:22": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith,",
+  "6:9": "Let’s not be weary in doing good, for we will reap in due season, if we don’t give up."
+ },
  "genesis": {
   "1:27": "God created man in his own image. In God’s image he created him; male and female he created them.",
   "2:7": "Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
