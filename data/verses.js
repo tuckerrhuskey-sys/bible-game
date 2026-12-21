@@ -218,6 +218,20 @@ export const VERSES = {
   "33:27": "The eternal God is your dwelling place. Underneath are the everlasting arms. He thrust out the enemy from before you, and said, ‘Destroy!’",
   "34:10": "Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face,"
  },
+ "ecclesiastes": {
+  "1:2": "“Vanity of vanities,” says the Preacher; “Vanity of vanities, all is vanity.”",
+  "2:24": "There is nothing better for a man than that he should eat and drink, and make his soul enjoy good in his labor. This also I saw, that it is from the hand of God.",
+  "3:1": "For everything there is a season, and a time for every purpose under heaven:",
+  "4:9": "Two are better than one, because they have a good reward for their labor.",
+  "5:2": "Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few.",
+  "6:12": "For who knows what is good for man in life, all the days of his vain life which he spends like a shadow? For who can tell a man what will be after him under the sun?",
+  "7:14": "In the day of prosperity be joyful, and in the day of adversity consider; yes, God has made the one side by side with the other, to the end that man should not find out anything after him.",
+  "8:12": "Though a sinner commits crimes a hundred times, and lives long, yet surely I know that it will be better with those who fear God, who are reverent before him.",
+  "9:10": "Whatever your hand finds to do, do it with your might; for there is no work, nor plan, nor knowledge, nor wisdom, in Sheol, where you are going.",
+  "10:1": "Dead flies cause the oil of the perfumer to produce an evil odor; so does a little folly outweigh wisdom and honor.",
+  "11:9": "Rejoice, young man, in your youth, and let your heart cheer you in the days of your youth, and walk in the ways of your heart, and in the sight of your eyes; but know that for all these things God will bring you into judgment.",
+  "12:13": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man."
+ },
  "esther": {
   "1:12": "But the queen Vashti refused to come at the king’s commandment by the eunuchs. Therefore the king was very angry, and his anger burned in him.",
   "2:17": "The king loved Esther more than all the women, and she obtained favor and kindness in his sight more than all the virgins; so that he set the royal crown on her head, and made her queen instead of Vashti.",

@@ -8,7 +8,7 @@ export const SECTIONS = {
 };
 
 // Books that have full chapter content (games). Add more ids here as content is written.
-export const DEEP_CONTENT = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', '1samuel', '2samuel', '1kings', '2kings', '1chronicles', '2chronicles', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'mark'];
+export const DEEP_CONTENT = ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', '1samuel', '2samuel', '1kings', '2kings', '1chronicles', '2chronicles', 'ezra', 'nehemiah', 'esther', 'job', 'psalms', 'proverbs', 'ecclesiastes', 'mark'];
 
 const B = (id, name, testament, section, chapters, author, written, summary) =>
   ({ id, name, testament, section, chapters, author, written, summary });
