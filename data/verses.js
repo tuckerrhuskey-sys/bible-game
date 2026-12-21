@@ -430,6 +430,10 @@ export const VERSES = {
   "2:4": "Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith.",
   "3:18": "yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!"
  },
+ "haggai": {
+  "1:5": "Now therefore this is what Yahweh of Armies says: Consider your ways.",
+  "2:9": "‘The latter glory of this house will be greater than the former,’ says Yahweh of Armies; ‘and in this place I will give peace,’ says Yahweh of Armies.”"
+ },
  "hosea": {
   "1:10": "Yet the number of the children of Israel will be as the sand of the sea, which can’t be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
   "2:19": "I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion.",
