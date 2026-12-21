@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever files change so phones pick up the update.
-const VERSION = 'v49';
+const VERSION = 'v50';
 const CACHE = `bible-game-${VERSION}`;
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
@@ -41,6 +41,9 @@ const CORE = [
   'data/books/galatians.js',
   'data/books/galatians/part1.js',
   'data/books/galatians/part2.js',
+  'data/books/ephesians.js',
+  'data/books/ephesians/part1.js',
+  'data/books/ephesians/part2.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 

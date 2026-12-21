@@ -320,6 +320,14 @@ export const VERSES = {
   "11:9": "Rejoice, young man, in your youth, and let your heart cheer you in the days of your youth, and walk in the ways of your heart, and in the sight of your eyes; but know that for all these things God will bring you into judgment.",
   "12:13": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man."
  },
+ "ephesians": {
+  "1:7": "in whom we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace,",
+  "2:8": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,",
+  "3:20": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us,",
+  "4:32": "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.",
+  "5:2": "Walk in love, even as Christ also loved us and gave himself up for us, an offering and a sacrifice to God for a sweet-smelling fragrance.",
+  "6:11": "Put on the whole armor of God, that you may be able to stand against the wiles of the devil."
+ },
  "esther": {
   "1:12": "But the queen Vashti refused to come at the king’s commandment by the eunuchs. Therefore the king was very angry, and his anger burned in him.",
   "2:17": "The king loved Esther more than all the women, and she obtained favor and kindness in his sight more than all the virgins; so that he set the royal crown on her head, and made her queen instead of Vashti.",
