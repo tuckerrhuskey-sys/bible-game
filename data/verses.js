@@ -734,5 +734,15 @@ export const VERSES = {
   "2:12": "May Yahweh repay your work, and a full reward be given to you from Yahweh, the God of Israel, under whose wings you have come to take refuge.”",
   "3:11": "Now, my daughter, don’t be afraid. I will do to you all that you say; for all the city of my people knows that you are a worthy woman.",
   "4:14": "The women said to Naomi, “Blessed be Yahweh, who has not left you today without a near kinsman. Let his name be famous in Israel."
+ },
+ "songofsolomon": {
+  "1:15": "Behold, you are beautiful, my love. Behold, you are beautiful. Your eyes are like doves.",
+  "2:4": "He brought me to the banquet hall. His banner over me is love.",
+  "3:4": "I had scarcely passed from them, when I found him whom my soul loves. I held him, and would not let him go, until I had brought him into my mother’s house, into the room of her who conceived me.",
+  "4:7": "You are all beautiful, my love. There is no spot in you.",
+  "5:16": "His mouth is sweetness; yes, he is altogether lovely. This is my beloved, and this is my friend, daughters of Jerusalem.",
+  "6:3": "I am my beloved’s, and my beloved is mine. He browses among the lilies.",
+  "7:10": "I am my beloved’s. His desire is toward me.",
+  "8:7": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned."
  }
 };
