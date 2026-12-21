@@ -182,6 +182,17 @@ export const VERSES = {
   "23:5": "Isn’t my house so with God? Yet he has made with me an everlasting covenant, ordered in all things, and sure, for it is all my salvation, and all my desire, although he doesn’t make it grow.",
   "24:24": "The king said to Araunah, “No; but I will most certainly buy it from you for a price. I will not offer burnt offerings to Yahweh my God which cost me nothing.” So David bought the threshing floor and the oxen for fifty shekels of silver."
  },
+ "amos": {
+  "1:2": "He said: “Yahweh will roar from Zion, and utter his voice from Jerusalem; and the pastures of the shepherds will mourn, and the top of Carmel will wither.”",
+  "2:6": "Yahweh says: “For three transgressions of Israel, yes, for four, I will not turn away its punishment; because they have sold the righteous for silver, and the needy for a pair of sandals;",
+  "3:7": "Surely the Lord Yahweh will do nothing, unless he reveals his secret to his servants the prophets.",
+  "4:12": "“Therefore thus I will do to you, Israel; because I will do this to you, prepare to meet your God, Israel.",
+  "5:24": "But let justice roll on like rivers, and righteousness like a mighty stream.",
+  "6:6": "who drink wine in bowls, and anoint themselves with the best oils; but they are not grieved for the affliction of Joseph.",
+  "7:15": "and Yahweh took me from following the flock, and Yahweh said to me, ‘Go, prophesy to my people Israel.’",
+  "8:11": "Behold, the days come,” says the Lord Yahweh, “that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing Yahweh’s words.",
+  "9:11": "In that day I will raise up the tent of David who is fallen, and close up its breaches, and I will raise up its ruins, and I will build it as in the days of old;"
+ },
  "daniel": {
   "1:8": "But Daniel purposed in his heart that he would not defile himself with the king’s dainties, nor with the wine which he drank. Therefore he requested of the prince of the eunuchs that he might not defile himself.",
   "2:44": "“In the days of those kings the God of heaven will set up a kingdom which will never be destroyed, nor will its sovereignty be left to another people; but it will break in pieces and consume all these kingdoms, and it will stand forever.",
