@@ -1226,6 +1226,11 @@ export const VERSES = {
   "7:10": "I am my beloved’s. His desire is toward me.",
   "8:7": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned."
  },
+ "titus": {
+  "1:16": "They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.",
+  "2:11": "For the grace of God has appeared, bringing salvation to all men,",
+  "3:5": "not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit,"
+ },
  "zechariah": {
   "1:3": "Therefore tell them: Yahweh of Armies says: ‘Return to me,’ says Yahweh of Armies, ‘and I will return to you,’ says Yahweh of Armies.",
   "2:5": "For I,’ says Yahweh, ‘will be to her a wall of fire around it, and I will be the glory in the middle of her.",
