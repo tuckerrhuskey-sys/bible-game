@@ -2,6 +2,7 @@
 // A pack is the same shape for a single chapter or a whole book, so one game works at both levels.
 import { bookById, DEEP_CONTENT } from '../data/books.js';
 import { VERSES, VERSE_TRANSLATION } from '../data/verses.js';
+import { balancedWrong } from './balance.js';
 
 const cache = {};
 
@@ -25,6 +26,8 @@ export function chapterPack(bookId, content, n) {
   const book = bookById(bookId);
   const c = content.chapters[n];
   if (!c) return null;
+  // Questions from this chapter and its neighbors, used to even out answer lengths.
+  const nearby = [content.chapters[+n - 1], c, content.chapters[+n + 1]].filter(Boolean).flatMap((x) => x.quiz || []);
   return {
     scope: 'chapter',
     bookId, book, ch: n,
@@ -35,7 +38,7 @@ export function chapterPack(bookId, content, n) {
     keyVerse: verseFor(bookId, c.keyVerse),
     events: (c.events || []).map(([t, r]) => ({ t, r, ch: n })),
     people: (c.people || []).map(([name, did, r]) => ({ name, did, r, ch: n })),
-    quiz: (c.quiz || []).map((q) => ({ ...tidyQuiz(q), ch: n })),
+    quiz: (c.quiz || []).map((q) => ({ ...tidyQuiz(q), w: balancedWrong(tidyQuiz(q), nearby), ch: n })),
     tf: (c.tf || []).map(([s, v, r, d]) => ({ s, v, r, d, ch: n })),
   };
 }

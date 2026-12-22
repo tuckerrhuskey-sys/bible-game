@@ -1,9 +1,9 @@
 // Offline support. Bump VERSION whenever files change so phones pick up the update.
-const VERSION = 'v67';
+const VERSION = 'v68';
 const CACHE = `bible-game-${VERSION}`;
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/app.js', 'js/util.js', 'js/store.js', 'js/content.js',
+  'js/app.js', 'js/util.js', 'js/store.js', 'js/content.js', 'js/balance.js',
   'js/games/index.js', 'js/games/common.js', 'js/games/summary.js', 'js/games/quiz.js', 'js/games/typing.js',
   'js/games/flashcards.js', 'js/games/people.js', 'js/games/order.js', 'js/games/keyverse.js',
   'js/games/truefalse.js', 'js/games/chaptermatch.js',
