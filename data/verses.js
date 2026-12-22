@@ -222,6 +222,11 @@ export const VERSES = {
   "23:5": "Isn’t my house so with God? Yet he has made with me an everlasting covenant, ordered in all things, and sure, for it is all my salvation, and all my desire, although he doesn’t make it grow.",
   "24:24": "The king said to Araunah, “No; but I will most certainly buy it from you for a price. I will not offer burnt offerings to Yahweh my God which cost me nothing.” So David bought the threshing floor and the oxen for fifty shekels of silver."
  },
+ "2thessalonians": {
+  "1:7": "and to give relief to you who are afflicted with us, when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire,",
+  "2:15": "So then, brothers, stand firm and hold the traditions which you were taught by us, whether by word or by letter.",
+  "3:3": "But the Lord is faithful, who will establish you and guard you from the evil one."
+ },
  "acts": {
   "1:8": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
   "2:38": "Peter said to them, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.",
