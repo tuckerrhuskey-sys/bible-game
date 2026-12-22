@@ -235,6 +235,12 @@ export const VERSES = {
   "2:15": "So then, brothers, stand firm and hold the traditions which you were taught by us, whether by word or by letter.",
   "3:3": "But the Lord is faithful, who will establish you and guard you from the evil one."
  },
+ "2timothy": {
+  "1:7": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+  "2:15": "Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.",
+  "3:16": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,",
+  "4:7": "I have fought the good fight. I have finished the course. I have kept the faith."
+ },
  "acts": {
   "1:8": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
   "2:38": "Peter said to them, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.",
