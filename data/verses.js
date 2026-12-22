@@ -191,6 +191,9 @@ export const VERSES = {
   "12:9": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
   "13:14": "The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen."
  },
+ "2john": {
+  "1:6": "This is love, that we should walk according to his commandments. This is the commandment, even as you heard from the beginning, that you should walk in it."
+ },
  "2kings": {
   "1:3": "But Yahweh’s angel said to Elijah the Tishbite, “Arise, go up to meet the messengers of the king of Samaria, and tell them, ‘Is it because there is no God in Israel, that you go to inquire of Baal Zebub, the god of Ekron?",
   "2:11": "As they continued on and talked, behold, a chariot of fire and horses of fire separated them, and Elijah went up by a whirlwind into heaven.",
@@ -259,6 +262,9 @@ export const VERSES = {
   "2:15": "Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.",
   "3:16": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,",
   "4:7": "I have fought the good fight. I have finished the course. I have kept the faith."
+ },
+ "3john": {
+  "1:4": "I have no greater joy than this: to hear about my children walking in truth."
  },
  "acts": {
   "1:8": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
@@ -829,6 +835,9 @@ export const VERSES = {
   "22:5": "Only take diligent heed to do the commandment and the law which Moses the servant of Yahweh commanded you, to love Yahweh your God, to walk in all his ways, to keep his commandments, to hold fast to him, and to serve him with all your heart and with all your soul.”",
   "23:14": "“Behold, today I am going the way of all the earth. You know in all your hearts and in all your souls that not one thing has failed of all the good things which Yahweh your God spoke concerning you. All have happened to you. Not one thing has failed of it.",
   "24:15": "If it seems evil to you to serve Yahweh, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve Yahweh.”"
+ },
+ "jude": {
+  "1:3": "Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints."
  },
  "judges": {
   "1:28": "When Israel had grown strong, they put the Canaanites to forced labor, and didn’t utterly drive them out.",

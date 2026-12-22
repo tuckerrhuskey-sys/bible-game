@@ -1,0 +1,57 @@
+// 3 John 1. Schema: see data/README.md. Q()/T() builders: see data/helpers.js
+import { Q, T } from '../../helpers.js';
+
+export default {
+  1: {
+    title: 'Gaius, Diotrephes and Demetrius',
+    summary: 'The elder writes to his beloved friend Gaius, whom he loves in truth. "Beloved, I pray that you may prosper in all things and be healthy, even as your soul prospers." He rejoiced greatly when brothers came and testified to Gaius\'s faithfulness to the truth. "I have no greater joy than this: to hear about my children walking in truth." Gaius does faithful work for the traveling brothers, even strangers, who have testified to his love before the church; he will do well to send them on their way in a manner worthy of God, because they went out for the sake of the Name, accepting nothing from the Gentiles. "We therefore ought to receive such, that we may be fellow workers for the truth." The elder wrote to the church, but Diotrephes, who loves to be first among them, does not accept their authority. So if the elder comes, he will bring up what Diotrephes is doing, slandering them with wicked words; not content with that, he refuses to welcome the brothers himself, stops those who want to, and throws them out of the church. "Beloved, don\'t imitate that which is evil, but that which is good. He who does good is of God. He who does evil hasn\'t seen God." Demetrius has a good testimony from everyone and from the truth itself, and the elder adds his own testimony. He has much to write but would rather not use pen and ink; he hopes to see Gaius soon and speak face to face. "Peace be to you. The friends greet you. Greet the friends by name."',
+    keyInfo: ['From the elder to Gaius the beloved (1:1)', 'Prayer for health and prosperity (1:2)', 'Gaius walks in truth (1:3)', 'No greater joy than children walking in truth (1:4)', 'Faithful hospitality to traveling brothers (1:5)', 'They went out for the sake of the Name (1:7)', 'Fellow workers for the truth (1:8)', 'Diotrephes loves to be first (1:9)', 'Diotrephes refuses the brothers and throws others out (1:10)', 'Imitate good, not evil (1:11)', 'Demetrius has a good testimony (1:12)', 'Greet the friends by name (1:14)'],
+    keyVerse: '1:4',
+    events: [
+      ['Greeting and prayer for Gaius', '1:1–2'],
+      ['Joy that Gaius walks in truth', '1:3–4'],
+      ['Gaius\'s hospitality to traveling brothers', '1:5–8'],
+      ['Diotrephes\' proud and unwelcoming behavior', '1:9–10'],
+      ['Imitate good; Demetrius commended', '1:11–12'],
+      ['Hope to visit; peace and greetings', '1:13–14'],
+    ],
+    people: [
+      ['The elder', 'Writer, traditionally John the apostle', '1:1'],
+      ['Gaius', 'Beloved friend who walks in truth and welcomes the brothers', '1:1'],
+      ['Diotrephes', 'Loves to be first and refuses the brothers', '1:9–10'],
+      ['Demetrius', 'Has a good testimony from everyone', '1:12'],
+    ],
+    quiz: [
+      Q(1, 'To whom is 3 John written?', 'Gaius', ['Timothy', 'Titus', 'The chosen lady'], '1:1', ['gaius']),
+      Q(1, 'What is the elder\'s greatest joy?', 'Hearing his children walk in truth', ['Receiving gifts', 'Being famous', 'Building churches'], '1:4', [], true),
+      Q(1, 'Who loves to be first in the church?', 'Diotrephes', ['Demetrius', 'Gaius', 'Diotrephes\' brother'], '1:9', ['diotrephes']),
+      Q(1, 'Who has a good testimony from everyone?', 'Demetrius', ['Diotrephes', 'Demas', 'Gaius'], '1:12', ['demetrius']),
+      Q(1, 'What should believers imitate, according to 1:11?', 'What is good', ['What is evil', 'What is popular', 'What is easy'], '1:11', ['that which is good', 'good']),
+      Q(2, 'What does the elder pray for Gaius in 1:2?', 'That he prosper and be healthy as his soul prospers', ['That he become rich', 'That he become a king', 'That he travel'], '1:2', [], true),
+      Q(2, 'What did the brothers testify about Gaius?', 'His faithfulness to the truth', ['His wealth', 'His sins', 'His travels'], '1:3', [], true),
+      Q(2, 'For whose sake did the traveling brothers go out?', 'The Name', ['Money', 'Rome', 'Adventure'], '1:7', ['the name']),
+      Q(2, 'What did the traveling brothers accept from the Gentiles?', 'Nothing', ['Money', 'Food', 'Horses'], '1:7', ['nothing']),
+      Q(2, 'What does receiving such workers make us?', 'Fellow workers for the truth', ['Rich', 'Famous', 'Elders'], '1:8', ['fellow workers for the truth']),
+      Q(2, 'Whom has someone who does evil not seen?', 'God', ['The elder', 'The church', 'Jerusalem'], '1:11', ['god']),
+      Q(2, 'What does the elder ask Gaius to do with the friends?', 'Greet them by name', ['Send them away', 'Write them letters', 'Pay them'], '1:14', ['greet them by name']),
+      Q(3, 'To whom has Gaius done faithful work, according to 1:5?', 'Brothers, even strangers', ['Only his family', 'Only the rich', 'Only the elders'], '1:5', [], true),
+      Q(3, 'Before whom did the brothers testify of Gaius\'s love?', 'The church (assembly)', ['The emperor', 'The synagogue', 'A judge'], '1:6', ['the church', 'the assembly']),
+      Q(3, 'How should Gaius send the brothers on their journey?', 'In a manner worthy of God', ['Quickly and quietly', 'With soldiers', 'Without food'], '1:6', [], true),
+      Q(3, 'What did Diotrephes not accept?', 'What the elder said (his authority)', ['Money', 'Food', 'The Old Testament'], '1:9', [], true),
+      Q(3, 'How did Diotrephes speak against the elder?', 'With wicked words, unjustly accusing', ['With praise', 'In a letter of thanks', 'He never spoke'], '1:10', [], true),
+      Q(3, 'What does Diotrephes do to those who want to welcome the brothers?', 'Stops them and throws them out of the church', ['Rewards them', 'Joins them', 'Ignores them'], '1:10', [], true),
+      Q(3, 'Besides everyone, who else testifies for Demetrius?', 'The truth itself, and the elder', ['Diotrephes', 'The Romans', 'No one'], '1:12', [], true),
+      Q(3, 'With what does the elder not want to write?', 'Ink and pen', ['Stone', 'Paint', 'Clay'], '1:13', ['ink and pen']),
+    ],
+    tf: [
+      T(1, 'The elder loved Gaius in truth.', true, '1:1'),
+      T(1, 'Diotrephes warmly welcomed the traveling brothers.', false, '1:10'),
+      T(2, 'He who does good is of God.', true, '1:11'),
+      T(2, 'The traveling brothers took money from the Gentiles.', false, '1:7'),
+      T(2, 'The elder planned to bring up Diotrephes\' deeds if he came.', true, '1:10'),
+      T(3, 'The elder hoped to see Gaius soon.', true, '1:14'),
+      T(3, 'The elder criticized Demetrius.', false, '1:12'),
+      T(3, 'The letter ends, "Peace be to you."', true, '1:14'),
+    ],
+  },
+};
