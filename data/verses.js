@@ -116,6 +116,14 @@ export const VERSES = {
   "4:16": "For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,",
   "5:17": "Pray without ceasing."
  },
+ "1timothy": {
+  "1:15": "The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.",
+  "2:5": "For there is one God, and one mediator between God and men, the man Christ Jesus,",
+  "3:16": "Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.",
+  "4:12": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+  "5:8": "But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith, and is worse than an unbeliever.",
+  "6:6": "But godliness with contentment is great gain."
+ },
  "2chronicles": {
   "1:10": "Now give me wisdom and knowledge, that I may go out and come in before this people; for who can judge this great people of yours?”",
   "2:6": "But who is able to build him a house, since heaven and the heaven of heavens can’t contain him? Who am I then, that I should build him a house, except just to burn incense before him?",
