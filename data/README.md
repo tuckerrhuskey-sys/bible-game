@@ -43,3 +43,10 @@ Every game reads these same fields, for a single chapter or the whole book:
 | Key Verse | keyVerse (+ verses.js) |
 | True/False Speed Run | tf, plus statements generated from quiz and people |
 | Chapter Match | events across chapters |
+
+## Geography / Map (`map/`)
+
+- `map/land.js`, `map/world.js` — every place, written with `L()` from `map/helpers.js` (see the comments there). Each place lists what happened there with a reference; its eras come from those references.
+- `map/journeys.js` — journeys for Trace the Journey, written with `J()`. Each stop is a place id.
+- `map/shapes.js` — **generated** coastlines, lakes, rivers, and modern borders from Natural Earth (public domain). Rebuild with `node scripts/build_map.mjs <folder of Natural Earth 10m geojson>`.
+- Run `node scripts/check_map.mjs` after any edit.

@@ -285,3 +285,74 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .st-prompt { margin-bottom: 12px; }
 .st-tester { margin-top: 18px; opacity: .85; }
 .st-mod { border-color: var(--gold); }
+
+/* ---------- Geography / Map ---------- */
+.mp-wrap { position: relative; width: 100%; height: min(58vh, 460px); min-height: 280px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #bcd6e6; margin: 10px 0; touch-action: none; user-select: none; -webkit-user-select: none; }
+.mp-wrap.tall { height: min(66vh, 560px); }
+.mp-svg { display: block; width: 100%; height: 100%; cursor: grab; font-family: inherit; }
+.mp-sea { fill: #bcd6e6; }
+.mp-land { fill: #efe3c8; stroke: #b9a888; stroke-width: 0.8px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.mp-lake { fill: #bcd6e6; stroke: #94b8cf; stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+.mp-river { fill: none; stroke: #79abd0; stroke-width: 1.4px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.mp-border { fill: none; stroke: #b0574b; stroke-width: 1px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; opacity: .75; }
+.mp-mlabel { fill: #a0473c; font-style: italic; text-anchor: middle; opacity: .8; paint-order: stroke; stroke: #efe3c8; stroke-width: 3px; vector-effect: non-scaling-stroke; pointer-events: none; }
+.mp-dot { fill: #7a4b2a; stroke: #fffdf8; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.mp-mark.water .mp-dot { fill: #2f6f9c; }
+.mp-mark.mount .mp-dot { fill: #6b7a3a; }
+.mp-label { fill: #2b2118; font-weight: 600; paint-order: stroke; stroke: #fffaf0; stroke-width: 3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+.mp-mark.region .mp-label { fill: #7d6b5a; font-style: italic; font-weight: 500; text-anchor: middle; letter-spacing: .04em; }
+.mp-mark.water.region .mp-label, .mp-mark.water .mp-label { fill: #2f5d7c; }
+.mp-pin-dot { stroke: #fff; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.mp-pin.good .mp-pin-dot { fill: var(--good); }
+.mp-pin.bad .mp-pin-dot { fill: var(--bad); }
+.mp-pin-label { fill: #1f3a2a; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 3.5px; vector-effect: non-scaling-stroke; }
+.mp-pin.bad .mp-pin-label { fill: var(--bad); }
+.mp-dash { stroke: var(--bad); stroke-width: 2px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+.mp-dash.good { stroke: var(--good); }
+.mp-route { fill: none; stroke: #c9962b; stroke-width: 3px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.mp-stop { fill: #c9962b; stroke: #fff; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.mp-blob { fill: rgba(201, 150, 43, .28); stroke: #c9962b; stroke-width: 2px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+.mp-blob.good { fill: rgba(46, 125, 79, .18); stroke: var(--good); }
+.mp-ring { fill: none; stroke: #d0482f; stroke-width: 3px; vector-effect: non-scaling-stroke; animation: mp-pulse 1.4s ease-in-out infinite; }
+@keyframes mp-pulse { 50% { opacity: .35; } }
+.mp-zoom { position: absolute; right: 8px; top: 8px; display: grid; gap: 6px; }
+.mp-zbtn { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: rgba(255, 253, 248, .92); color: #2b2118; font-size: 22px; line-height: 1; cursor: pointer; box-shadow: var(--shadow); }
+.mp-prompt { margin: 4px 0; }
+.mp-prompt .question { margin: 2px 0 4px; }
+.mp-q { font-size: 21px; }
+.mp-qsub { font-size: 15px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+.mp-here { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+.mp-unsure { font-size: 13px; color: var(--muted); margin: 6px 0; }
+.mp-card h3 { margin-bottom: 2px; }
+.mp-meta { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+.mp-what { margin: 6px 0; padding-left: 20px; font-size: 15px; }
+.mp-what li { margin: 4px 0; }
+.mp-people { font-size: 14px; margin-top: 8px; }
+.mp-people a, .mp-more { color: var(--accent); }
+.mp-more { display: inline-block; font-size: 14px; margin-top: 8px; font-weight: 600; text-decoration: none; }
+.mp-chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.mp-chips::-webkit-scrollbar { display: none; }
+.mp-chip { flex: none; border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: 6px 12px; font-size: 14px; cursor: pointer; }
+.mp-chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.mp-searchrow { position: relative; }
+.mp-search { margin-top: 4px; }
+.mp-results { display: grid; gap: 4px; margin-top: 4px; }
+.mp-hit { text-align: left; border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 8px 10px; cursor: pointer; }
+.mp-hit small { color: var(--muted); }
+.mp-toggle { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin: 10px 0; cursor: pointer; }
+.mp-toggle span { display: grid; }
+.mp-toggle small { color: var(--muted); font-size: 13px; }
+.mp-switch { width: 22px; height: 22px; accent-color: var(--accent); flex: none; }
+@media (prefers-color-scheme: dark) {
+  .mp-wrap, .mp-sea { background: #2b4454; fill: #2b4454; }
+  .mp-land { fill: #4a4236; stroke: #6a5d4a; }
+  .mp-lake { fill: #2b4454; stroke: #3e6174; }
+  .mp-river { stroke: #5c8fb3; }
+  .mp-label { fill: #f6efe3; stroke: #2a241d; }
+  .mp-mark.region .mp-label { fill: #d9c7ae; }
+  .mp-mark.water .mp-label { fill: #9cc7e6; }
+  .mp-mlabel { stroke: #4a4236; fill: #ef9d90; }
+  .mp-dot { fill: #e0a96d; stroke: #1b1713; }
+  .mp-pin-label { fill: #d6f5e2; stroke: #1b1713; }
+  .mp-zbtn { background: rgba(38, 32, 26, .92); color: #f1e9dd; }
+}
