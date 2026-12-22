@@ -256,6 +256,13 @@ export const VERSES = {
   "8:11": "Behold, the days come,” says the Lord Yahweh, “that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing Yahweh’s words.",
   "9:11": "In that day I will raise up the tent of David who is fallen, and close up its breaches, and I will raise up its ruins, and I will build it as in the days of old;"
  },
+ "colossians": {
+  "1:15": "He is the image of the invisible God, the firstborn of all creation.",
+  "1:18": "He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence.",
+  "2:9": "For in him all the fullness of the Deity dwells bodily,",
+  "3:23": "And whatever you do, work heartily, as for the Lord, and not for men,",
+  "4:6": "Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one."
+ },
  "daniel": {
   "1:8": "But Daniel purposed in his heart that he would not defile himself with the king’s dainties, nor with the wine which he drank. Therefore he requested of the prince of the eunuchs that he might not defile himself.",
   "2:44": "“In the days of those kings the God of heaven will set up a kingdom which will never be destroyed, nor will its sovereignty be left to another people; but it will break in pieces and consume all these kingdoms, and it will stand forever.",
