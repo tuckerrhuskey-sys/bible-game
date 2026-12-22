@@ -109,6 +109,13 @@ export const VERSES = {
   "30:6": "David was greatly distressed; for the people spoke of stoning him, because the souls of all the people were grieved, every man for his sons and for his daughters; but David strengthened himself in Yahweh his God.",
   "31:6": "So Saul died, and his three sons, and his armor bearer, and all his men, that same day together."
  },
+ "1thessalonians": {
+  "1:9": "For they themselves report concerning us what kind of a reception we had from you, and how you turned to God from idols, to serve a living and true God,",
+  "2:13": "For this cause we also thank God without ceasing, that when you received from us the word of the message of God, you accepted it not as the word of men, but as it is in truth, the word of God, which also works in you who believe.",
+  "3:12": "May the Lord make you to increase and abound in love toward one another, and toward all men, even as we also do toward you,",
+  "4:16": "For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,",
+  "5:17": "Pray without ceasing."
+ },
  "2chronicles": {
   "1:10": "Now give me wisdom and knowledge, that I may go out and come in before this people; for who can judge this great people of yours?”",
   "2:6": "But who is able to build him a house, since heaven and the heaven of heavens can’t contain him? Who am I then, that I should build him a house, except just to burn incense before him?",
