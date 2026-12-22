@@ -33,6 +33,31 @@ export const VERSES = {
   "28:9": "You, Solomon my son, know the God of your father, and serve him with a perfect heart and with a willing mind; for Yahweh searches all hearts, and understands all the imaginations of the thoughts. If you seek him, he will be found by you; but if you forsake him, he will cast you off forever.",
   "29:11": "Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and in the earth is yours. Yours is the kingdom, Yahweh, and you are exalted as head above all."
  },
+ "1corinthians": {
+  "1:18": "For the word of the cross is foolishness to those who are dying, but to us who are being saved it is the power of God.",
+  "2:2": "For I determined not to know anything among you except Jesus Christ and him crucified.",
+  "3:11": "For no one can lay any other foundation than that which has been laid, which is Jesus Christ.",
+  "4:2": "Here, moreover, it is required of stewards that they be found faithful.",
+  "5:7": "Purge out the old yeast, that you may be a new lump, even as you are unleavened. For indeed Christ, our Passover, has been sacrificed in our place.",
+  "6:19": "Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own,",
+  "7:17": "Only, as the Lord has distributed to each man, as God has called each, so let him walk. So I command in all the assemblies.",
+  "8:1": "Now concerning things sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.",
+  "9:22": "To the weak I became as weak, that I might gain the weak. I have become all things to all men, that I may by all means save some.",
+  "10:13": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.",
+  "11:26": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes.",
+  "12:27": "Now you are the body of Christ, and members individually.",
+  "13:13": "But now faith, hope, and love remain—these three. The greatest of these is love.",
+  "14:40": "Let all things be done decently and in order.",
+  "15:3": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures,",
+  "16:14": "Let all that you do be done in love."
+ },
+ "1john": {
+  "1:9": "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.",
+  "2:1": "My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous.",
+  "3:1": "See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.",
+  "4:19": "We love him, because he first loved us.",
+  "5:13": "These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God."
+ },
  "1kings": {
   "1:30": "most certainly as I swore to you by Yahweh, the God of Israel, saying, ‘Assuredly Solomon your son shall reign after me, and he shall sit on my throne in my place;’ I will most certainly do this today.”",
   "2:3": "and keep the instruction of Yahweh your God, to walk in his ways, to keep his statutes, his commandments, his ordinances, and his testimonies, according to that which is written in the law of Moses, that you may prosper in all that you do, and wherever you turn yourself.",
@@ -57,6 +82,13 @@ export const VERSES = {
   "20:28": "A man of God came near and spoke to the king of Israel, and said, “Yahweh says, ‘Because the Syrians have said, “Yahweh is a god of the hills, but he is not a god of the valleys;” therefore I will deliver all this great multitude into your hand, and you shall know that I am Yahweh.’ ”",
   "21:19": "You shall speak to him, saying, ‘Yahweh says, “Have you killed and also taken possession?” ’ You shall speak to him, saying, ‘Yahweh says, “In the place where dogs licked the blood of Naboth, dogs will lick your blood, even yours.” ’ ”",
   "22:14": "Micaiah said, “As Yahweh lives, what Yahweh says to me, that I will speak.”"
+ },
+ "1peter": {
+  "1:3": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,",
+  "2:9": "But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.",
+  "3:15": "But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,",
+  "4:8": "And above all things be earnest in your love among yourselves, for love covers a multitude of sins.",
+  "5:7": "casting all your worries on him, because he cares for you."
  },
  "1samuel": {
   "1:27": "I prayed for this child, and Yahweh has given me my petition which I asked of him.",
@@ -90,6 +122,21 @@ export const VERSES = {
   "29:9": "Achish answered David, “I know that you are good in my sight, as an angel of God. Notwithstanding the princes of the Philistines have said, ‘He shall not go up with us to the battle.’",
   "30:6": "David was greatly distressed; for the people spoke of stoning him, because the souls of all the people were grieved, every man for his sons and for his daughters; but David strengthened himself in Yahweh his God.",
   "31:6": "So Saul died, and his three sons, and his armor bearer, and all his men, that same day together."
+ },
+ "1thessalonians": {
+  "1:9": "For they themselves report concerning us what kind of a reception we had from you, and how you turned to God from idols, to serve a living and true God,",
+  "2:13": "For this cause we also thank God without ceasing, that when you received from us the word of the message of God, you accepted it not as the word of men, but as it is in truth, the word of God, which also works in you who believe.",
+  "3:12": "May the Lord make you to increase and abound in love toward one another, and toward all men, even as we also do toward you,",
+  "4:16": "For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,",
+  "5:17": "Pray without ceasing."
+ },
+ "1timothy": {
+  "1:15": "The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.",
+  "2:5": "For there is one God, and one mediator between God and men, the man Christ Jesus,",
+  "3:16": "Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.",
+  "4:12": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
+  "5:8": "But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith, and is worse than an unbeliever.",
+  "6:6": "But godliness with contentment is great gain."
  },
  "2chronicles": {
   "1:10": "Now give me wisdom and knowledge, that I may go out and come in before this people; for who can judge this great people of yours?”",
@@ -129,6 +176,24 @@ export const VERSES = {
   "35:18": "There was no Passover like that kept in Israel from the days of Samuel the prophet, nor did any of the kings of Israel keep such a Passover as Josiah kept, with the priests, the Levites, and all Judah and Israel who were present, and the inhabitants of Jerusalem.",
   "36:15": "Yahweh, the God of their fathers, sent to them by his messengers, rising up early and sending, because he had compassion on his people, and on his dwelling place;"
  },
+ "2corinthians": {
+  "1:4": "who comforts us in all our affliction, that we may be able to comfort those who are in any affliction, through the comfort with which we ourselves are comforted by God.",
+  "2:14": "Now thanks be to God, who always leads us in triumph in Christ, and reveals through us the sweet aroma of his knowledge in every place.",
+  "3:18": "But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit.",
+  "4:7": "But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God, and not from ourselves.",
+  "5:17": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+  "6:2": "for he says, “At an acceptable time I listened to you. In a day of salvation I helped you.” Behold, now is the acceptable time. Behold, now is the day of salvation.",
+  "7:10": "For godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death.",
+  "8:9": "For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich.",
+  "9:7": "Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver.",
+  "10:5": "throwing down imaginations and every high thing that is exalted against the knowledge of God and bringing every thought into captivity to the obedience of Christ,",
+  "11:30": "If I must boast, I will boast of the things that concern my weakness.",
+  "12:9": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
+  "13:14": "The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen."
+ },
+ "2john": {
+  "1:6": "This is love, that we should walk according to his commandments. This is the commandment, even as you heard from the beginning, that you should walk in it."
+ },
  "2kings": {
   "1:3": "But Yahweh’s angel said to Elijah the Tishbite, “Arise, go up to meet the messengers of the king of Samaria, and tell them, ‘Is it because there is no God in Israel, that you go to inquire of Baal Zebub, the god of Ekron?",
   "2:11": "As they continued on and talked, behold, a chariot of fire and horses of fire separated them, and Elijah went up by a whirlwind into heaven.",
@@ -156,6 +221,11 @@ export const VERSES = {
   "24:3": "Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did,",
   "25:21": "The king of Babylon attacked them, and put them to death at Riblah in the land of Hamath. So Judah was carried away captive out of his land."
  },
+ "2peter": {
+  "1:21": "For no prophecy ever came by the will of man: but holy men of God spoke, being moved by the Holy Spirit.",
+  "2:9": "the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment,",
+  "3:9": "The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance."
+ },
  "2samuel": {
   "1:26": "I am distressed for you, my brother Jonathan. You have been very pleasant to me. Your love to me was wonderful, passing the love of women.",
   "2:4": "The men of Judah came, and there they anointed David king over the house of Judah. They told David, “The men of Jabesh Gilead were those who buried Saul.”",
@@ -182,6 +252,50 @@ export const VERSES = {
   "23:5": "Isn’t my house so with God? Yet he has made with me an everlasting covenant, ordered in all things, and sure, for it is all my salvation, and all my desire, although he doesn’t make it grow.",
   "24:24": "The king said to Araunah, “No; but I will most certainly buy it from you for a price. I will not offer burnt offerings to Yahweh my God which cost me nothing.” So David bought the threshing floor and the oxen for fifty shekels of silver."
  },
+ "2thessalonians": {
+  "1:7": "and to give relief to you who are afflicted with us, when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire,",
+  "2:15": "So then, brothers, stand firm and hold the traditions which you were taught by us, whether by word or by letter.",
+  "3:3": "But the Lord is faithful, who will establish you and guard you from the evil one."
+ },
+ "2timothy": {
+  "1:7": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+  "2:15": "Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.",
+  "3:16": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,",
+  "4:7": "I have fought the good fight. I have finished the course. I have kept the faith."
+ },
+ "3john": {
+  "1:4": "I have no greater joy than this: to hear about my children walking in truth."
+ },
+ "acts": {
+  "1:8": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
+  "2:38": "Peter said to them, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.",
+  "3:6": "But Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!”",
+  "4:12": "There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!”",
+  "5:29": "But Peter and the apostles answered, “We must obey God rather than men.",
+  "6:4": "But we will continue steadfastly in prayer and in the ministry of the word.”",
+  "7:56": "and said, “Behold, I see the heavens opened, and the Son of Man standing at the right hand of God!”",
+  "8:4": "Therefore those who were scattered abroad went around preaching the word.",
+  "9:15": "But the Lord said to him, “Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel.",
+  "10:34": "Peter opened his mouth and said, “Truly I perceive that God doesn’t show favoritism;",
+  "11:26": "When he had found him, he brought him to Antioch. For a whole year they were gathered together with the assembly, and taught many people. The disciples were first called Christians in Antioch.",
+  "12:5": "Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him.",
+  "13:47": "For so has the Lord commanded us, saying, ‘I have set you as a light for the Gentiles, that you should bring salvation to the uttermost parts of the earth.’ ”",
+  "14:22": "strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom.",
+  "15:11": "But we believe that we are saved through the grace of the Lord Jesus, just as they are.”",
+  "16:31": "They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.”",
+  "17:11": "Now these were more noble than those in Thessalonica, in that they received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so.",
+  "18:9": "The Lord said to Paul in the night by a vision, “Don’t be afraid, but speak and don’t be silent;",
+  "19:20": "So the word of the Lord was growing and becoming mighty.",
+  "20:24": "But these things don’t count; nor do I hold my life dear to myself, so that I may finish my race with joy, and the ministry which I received from the Lord Jesus, to fully testify to the Good News of the grace of God.",
+  "21:13": "Then Paul answered, “What are you doing, weeping and breaking my heart? For I am ready not only to be bound, but also to die at Jerusalem for the name of the Lord Jesus.”",
+  "22:15": "For you will be a witness for him to all men of what you have seen and heard.",
+  "23:11": "The following night, the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome.”",
+  "24:16": "In this I also practice always having a conscience void of offense toward God and men.",
+  "25:11": "For if I have done wrong and have committed anything worthy of death, I don’t refuse to die; but if none of those things is true that they accuse me of, no one can give me up to them. I appeal to Caesar!”",
+  "26:18": "to open their eyes, that they may turn from darkness to light and from the power of Satan to God, that they may receive remission of sins and an inheritance among those who are sanctified by faith in me.’",
+  "27:25": "Therefore, sirs, cheer up! For I believe God, that it will be just as it has been spoken to me.",
+  "28:31": "preaching God’s Kingdom, and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance."
+ },
  "amos": {
   "1:2": "He said: “Yahweh will roar from Zion, and utter his voice from Jerusalem; and the pastures of the shepherds will mourn, and the top of Carmel will wither.”",
   "2:6": "Yahweh says: “For three transgressions of Israel, yes, for four, I will not turn away its punishment; because they have sold the righteous for silver, and the needy for a pair of sandals;",
@@ -192,6 +306,13 @@ export const VERSES = {
   "7:15": "and Yahweh took me from following the flock, and Yahweh said to me, ‘Go, prophesy to my people Israel.’",
   "8:11": "Behold, the days come,” says the Lord Yahweh, “that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing Yahweh’s words.",
   "9:11": "In that day I will raise up the tent of David who is fallen, and close up its breaches, and I will raise up its ruins, and I will build it as in the days of old;"
+ },
+ "colossians": {
+  "1:15": "He is the image of the invisible God, the firstborn of all creation.",
+  "1:18": "He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence.",
+  "2:9": "For in him all the fullness of the Deity dwells bodily,",
+  "3:23": "And whatever you do, work heartily, as for the Lord, and not for men,",
+  "4:6": "Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one."
  },
  "daniel": {
   "1:8": "But Daniel purposed in his heart that he would not defile himself with the king’s dainties, nor with the wine which he drank. Therefore he requested of the prince of the eunuchs that he might not defile himself.",
@@ -256,6 +377,14 @@ export const VERSES = {
   "10:1": "Dead flies cause the oil of the perfumer to produce an evil odor; so does a little folly outweigh wisdom and honor.",
   "11:9": "Rejoice, young man, in your youth, and let your heart cheer you in the days of your youth, and walk in the ways of your heart, and in the sight of your eyes; but know that for all these things God will bring you into judgment.",
   "12:13": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man."
+ },
+ "ephesians": {
+  "1:7": "in whom we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace,",
+  "2:8": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,",
+  "3:20": "Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us,",
+  "4:32": "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.",
+  "5:2": "Walk in love, even as Christ also loved us and gave himself up for us, an offering and a sacrifice to God for a sweet-smelling fragrance.",
+  "6:11": "Put on the whole armor of God, that you may be able to stand against the wiles of the devil."
  },
  "esther": {
   "1:12": "But the queen Vashti refused to come at the king’s commandment by the eunuchs. Therefore the king was very angry, and his anger burned in him.",
@@ -373,6 +502,14 @@ export const VERSES = {
   "9:6": "and I said, “My God, I am ashamed and blush to lift up my face to you, my God; for our iniquities have increased over our head, and our guiltiness has grown up to the heavens.",
   "10:4": "Arise; for the matter belongs to you, and we are with you. Be courageous, and do it.”"
  },
+ "galatians": {
+  "1:10": "For am I now seeking the favor of men, or of God? Or am I striving to please men? For if I were still pleasing men, I wouldn’t be a servant of Christ.",
+  "2:20": "I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me, and gave himself up for me.",
+  "3:28": "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus.",
+  "4:4": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law,",
+  "5:22": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith,",
+  "6:9": "Let’s not be weary in doing good, for we will reap in due season, if we don’t give up."
+ },
  "genesis": {
   "1:27": "God created man in his own image. In God’s image he created him; male and female he created them.",
   "2:7": "Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
@@ -433,6 +570,21 @@ export const VERSES = {
  "haggai": {
   "1:5": "Now therefore this is what Yahweh of Armies says: Consider your ways.",
   "2:9": "‘The latter glory of this house will be greater than the former,’ says Yahweh of Armies; ‘and in this place I will give peace,’ says Yahweh of Armies.”"
+ },
+ "hebrews": {
+  "1:3": "His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,",
+  "2:18": "For in that he himself has suffered being tempted, he is able to help those who are tempted.",
+  "3:13": "but exhort one another day by day, so long as it is called “today”, lest any one of you be hardened by the deceitfulness of sin.",
+  "4:12": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.",
+  "5:9": "Having been made perfect, he became to all of those who obey him the author of eternal salvation,",
+  "6:19": "This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil;",
+  "7:25": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.",
+  "8:10": "“For this is the covenant that I will make with the house of Israel. After those days,” says the Lord; “I will put my laws into their mind, I will also write them on their heart. I will be their God, and they will be my people.",
+  "9:28": "so Christ also, having been offered once to bear the sins of many, will appear a second time, without sin, to those who are eagerly waiting for him for salvation.",
+  "10:23": "let’s hold fast the confession of our hope without wavering; for he who promised is faithful.",
+  "11:6": "Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him.",
+  "12:2": "looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.",
+  "13:8": "Jesus Christ is the same yesterday, today, and forever."
  },
  "hosea": {
   "1:10": "Yet the number of the children of Israel will be as the sand of the sea, which can’t be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
@@ -517,6 +669,13 @@ export const VERSES = {
   "64:8": "But now, Yahweh, you are our Father. We are the clay and you our potter. We all are the work of your hand.",
   "65:17": "“For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind.",
   "66:2": "For my hand has made all these things, and so all these things came to be,” says Yahweh: “but I will look to this man, even to he who is poor and of a contrite spirit, and who trembles at my word."
+ },
+ "james": {
+  "1:22": "But be doers of the word, and not only hearers, deluding your own selves.",
+  "2:17": "Even so faith, if it has no works, is dead in itself.",
+  "3:17": "But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy.",
+  "4:8": "Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded.",
+  "5:16": "Confess your offenses to one another, and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective."
  },
  "jeremiah": {
   "1:5": "“Before I formed you in the womb, I knew you. Before you were born, I sanctified you. I have appointed you a prophet to the nations.”",
@@ -622,6 +781,29 @@ export const VERSES = {
   "2:28": "“It will happen afterward, that I will pour out my Spirit on all flesh; and your sons and your daughters will prophesy. Your old men will dream dreams. Your young men will see visions.",
   "3:16": "Yahweh will roar from Zion, and thunder from Jerusalem; and the heavens and the earth will shake; but Yahweh will be a refuge to his people, and a stronghold to the children of Israel."
  },
+ "john": {
+  "1:14": "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth.",
+  "2:11": "This beginning of his signs Jesus did in Cana of Galilee, and revealed his glory; and his disciples believed in him.",
+  "3:16": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.",
+  "4:14": "but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life.”",
+  "5:24": "“Most certainly I tell you, he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life.",
+  "6:35": "Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty.",
+  "7:37": "Now on the last and greatest day of the feast, Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!",
+  "8:12": "Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”",
+  "9:25": "He therefore answered, “I don’t know if he is a sinner. One thing I do know: that though I was blind, now I see.”",
+  "10:11": "I am the good shepherd. The good shepherd lays down his life for the sheep.",
+  "11:25": "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.",
+  "12:24": "Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.",
+  "13:34": "A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.",
+  "14:6": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.",
+  "15:5": "I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing.",
+  "16:33": "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”",
+  "17:3": "This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.",
+  "18:36": "Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.”",
+  "19:30": "When Jesus therefore had received the vinegar, he said, “It is finished.” He bowed his head, and gave up his spirit.",
+  "20:31": "but these are written, that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name.",
+  "21:17": "He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep."
+ },
  "jonah": {
   "1:17": "Yahweh prepared a great fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights.",
   "2:9": "But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.”",
@@ -653,6 +835,9 @@ export const VERSES = {
   "22:5": "Only take diligent heed to do the commandment and the law which Moses the servant of Yahweh commanded you, to love Yahweh your God, to walk in all his ways, to keep his commandments, to hold fast to him, and to serve him with all your heart and with all your soul.”",
   "23:14": "“Behold, today I am going the way of all the earth. You know in all your hearts and in all your souls that not one thing has failed of all the good things which Yahweh your God spoke concerning you. All have happened to you. Not one thing has failed of it.",
   "24:15": "If it seems evil to you to serve Yahweh, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve Yahweh.”"
+ },
+ "jude": {
+  "1:3": "Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints."
  },
  "judges": {
   "1:28": "When Israel had grown strong, they put the Canaanites to forced labor, and didn’t utterly drive them out.",
@@ -713,6 +898,32 @@ export const VERSES = {
   "25:10": "You shall make the fiftieth year holy, and proclaim liberty throughout the land to all its inhabitants. It shall be a jubilee to you; and each of you shall return to his own property, and each of you shall return to his family.",
   "26:12": "I will walk among you, and will be your God, and you will be my people.",
   "27:30": "“ ‘All the tithe of the land, whether of the seed of the land or of the fruit of the trees, is Yahweh’s. It is holy to Yahweh."
+ },
+ "luke": {
+  "1:37": "For nothing spoken by God is impossible.”",
+  "2:11": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+  "3:22": "and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”",
+  "4:18": "“The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed,",
+  "5:32": "I have not come to call the righteous, but sinners to repentance.”",
+  "6:31": "“As you would like people to do to you, do exactly so to them.",
+  "7:47": "Therefore I tell you, her sins, which are many, are forgiven, for she loved much. But one to whom little is forgiven, loves little.”",
+  "8:15": "Those in the good ground, these are those who with an honest and good heart, having heard the word, hold it tightly, and produce fruit with perseverance.",
+  "9:23": "He said to all, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me.",
+  "10:27": "He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself.”",
+  "11:9": "“I tell you, keep asking, and it will be given you. Keep seeking, and you will find. Keep knocking, and it will be opened to you.",
+  "12:34": "For where your treasure is, there will your heart be also.",
+  "13:24": "“Strive to enter in by the narrow door, for many, I tell you, will seek to enter in and will not be able.",
+  "14:11": "For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”",
+  "15:24": "for this, my son, was dead, and is alive again. He was lost, and is found.’ Then they began to celebrate.",
+  "16:13": "No servant can serve two masters, for either he will hate the one, and love the other; or else he will hold to one, and despise the other. You aren’t able to serve God and Mammon.”",
+  "17:15": "One of them, when he saw that he was healed, turned back, glorifying God with a loud voice.",
+  "18:13": "But the tax collector, standing far away, wouldn’t even lift up his eyes to heaven, but beat his breast, saying, ‘God, be merciful to me, a sinner!’",
+  "19:10": "For the Son of Man came to seek and to save that which was lost.”",
+  "20:25": "He said to them, “Then give to Caesar the things that are Caesar’s, and to God the things that are God’s.”",
+  "21:33": "Heaven and earth will pass away, but my words will by no means pass away.",
+  "22:42": "saying, “Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done.”",
+  "23:34": "Jesus said, “Father, forgive them, for they don’t know what they are doing.” Dividing his garments among them, they cast lots.",
+  "24:6": "He isn’t here, but is risen. Remember what he told you when he was still in Galilee,"
  },
  "malachi": {
   "1:11": "For from the rising of the sun even to its going down, my name is great among the nations, and in every place incense will be offered to my name, and a pure offering: for my name is great among the nations,” says Yahweh of Armies.",
@@ -838,6 +1049,16 @@ export const VERSES = {
  },
  "obadiah": {
   "1:15": "For the day of Yahweh is near all the nations! As you have done, it will be done to you. Your deeds will return upon your own head."
+ },
+ "philemon": {
+  "1:16": "no longer as a slave, but more than a slave, a beloved brother, especially to me, but how much rather to you, both in the flesh and in the Lord."
+ },
+ "philippians": {
+  "1:21": "For to me to live is Christ, and to die is gain.",
+  "2:5": "Have this in your mind, which was also in Christ Jesus,",
+  "3:14": "I press on toward the goal for the prize of the high calling of God in Christ Jesus.",
+  "4:4": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+  "4:13": "I can do all things through Christ, who strengthens me."
  },
  "proverbs": {
   "1:7": "The fear of Yahweh is the beginning of knowledge; but the foolish despise wisdom and instruction.",
@@ -1024,6 +1245,48 @@ export const VERSES = {
   "149:4": "For Yahweh takes pleasure in his people. He crowns the humble with salvation.",
   "150:6": "Let everything that has breath praise Yah! Praise Yah!"
  },
+ "revelation": {
+  "1:8": "“I am the Alpha and the Omega,” says the Lord God, “who is and who was and who is to come, the Almighty.”",
+  "2:10": "Don’t be afraid of the things which you are about to suffer. Behold, the devil is about to throw some of you into prison, that you may be tested; and you will have oppression for ten days. Be faithful to death, and I will give you the crown of life.",
+  "3:20": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him, and will dine with him, and he with me.",
+  "4:11": "“Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power, for you created all things, and because of your desire they existed, and were created!”",
+  "5:12": "saying with a loud voice, “Worthy is the Lamb who has been killed to receive the power, wealth, wisdom, strength, honor, glory, and blessing!”",
+  "6:17": "for the great day of his wrath has come; and who is able to stand?”",
+  "7:17": "for the Lamb who is in the middle of the throne shepherds them and leads them to springs of life-giving waters. And God will wipe away every tear from their eyes.”",
+  "8:4": "The smoke of the incense, with the prayers of the saints, went up before God out of the angel’s hand.",
+  "9:20": "The rest of mankind, who were not killed with these plagues, didn’t repent of the works of their hands, that they wouldn’t worship demons, and the idols of gold, and of silver, and of brass, and of stone, and of wood; which can’t see, hear, or walk.",
+  "10:7": "but in the days of the voice of the seventh angel, when he is about to sound, then the mystery of God is finished, as he declared to his servants, the prophets.",
+  "11:15": "The seventh angel sounded, and great voices in heaven followed, saying, “The kingdom of the world has become the Kingdom of our Lord, and of his Christ. He will reign forever and ever!”",
+  "12:11": "They overcame him because of the Lamb’s blood, and because of the word of their testimony. They didn’t love their life, even to death.",
+  "13:8": "All who dwell on the earth will worship him, everyone whose name has not been written from the foundation of the world in the book of life of the Lamb who has been killed.",
+  "14:13": "I heard a voice from heaven saying, “Write, ‘Blessed are the dead who die in the Lord from now on.’ ” “Yes,” says the Spirit, “that they may rest from their labors; for their works follow with them.”",
+  "15:3": "They sang the song of Moses, the servant of God, and the song of the Lamb, saying, “Great and marvelous are your works, Lord God, the Almighty! Righteous and true are your ways, you King of the nations.",
+  "16:7": "I heard the altar saying, “Yes, Lord God, the Almighty, true and righteous are your judgments.”",
+  "17:14": "These will war against the Lamb, and the Lamb will overcome them, for he is Lord of lords, and King of kings, and those who are with him are called chosen and faithful.”",
+  "18:4": "I heard another voice from heaven, saying, “Come out of her, my people, that you have no participation in her sins, and that you don’t receive of her plagues,",
+  "19:16": "He has on his garment and on his thigh a name written, “KING OF KINGS, AND LORD OF LORDS.”",
+  "20:12": "I saw the dead, the great and the small, standing before the throne, and they opened books. Another book was opened, which is the book of life. The dead were judged out of the things which were written in the books, according to their works.",
+  "21:4": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”",
+  "22:20": "He who testifies these things says, “Yes, I come quickly.” Amen! Yes, come, Lord Jesus."
+ },
+ "romans": {
+  "1:16": "For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.",
+  "2:4": "Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?",
+  "3:23": "for all have sinned, and fall short of the glory of God;",
+  "4:3": "For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.”",
+  "5:8": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+  "6:23": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+  "7:24": "What a wretched man I am! Who will deliver me out of the body of this death?",
+  "8:28": "We know that all things work together for good for those who love God, for those who are called according to his purpose.",
+  "9:16": "So then it is not of him who wills, nor of him who runs, but of God who has mercy.",
+  "10:9": "that if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved.",
+  "11:33": "Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!",
+  "12:2": "Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+  "13:10": "Love doesn’t harm a neighbor. Love therefore is the fulfillment of the law.",
+  "14:17": "for God’s Kingdom is not eating and drinking, but righteousness, peace, and joy in the Holy Spirit.",
+  "15:13": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit.",
+  "16:20": "And the God of peace will quickly crush Satan under your feet. The grace of our Lord Jesus Christ be with you."
+ },
  "ruth": {
   "1:16": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
   "2:12": "May Yahweh repay your work, and a full reward be given to you from Yahweh, the God of Israel, under whose wings you have come to take refuge.”",
@@ -1039,6 +1302,11 @@ export const VERSES = {
   "6:3": "I am my beloved’s, and my beloved is mine. He browses among the lilies.",
   "7:10": "I am my beloved’s. His desire is toward me.",
   "8:7": "Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned."
+ },
+ "titus": {
+  "1:16": "They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.",
+  "2:11": "For the grace of God has appeared, bringing salvation to all men,",
+  "3:5": "not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit,"
  },
  "zechariah": {
   "1:3": "Therefore tell them: Yahweh of Armies says: ‘Return to me,’ says Yahweh of Armies, ‘and I will return to you,’ says Yahweh of Armies.",

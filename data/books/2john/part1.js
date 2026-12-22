@@ -1,0 +1,57 @@
+// 2 John 1. Schema: see data/README.md. Q()/T() builders: see data/helpers.js
+import { Q, T } from '../../helpers.js';
+
+export default {
+  1: {
+    title: 'Walk in Truth and Love',
+    summary: 'The elder writes to "the chosen lady and her children," whom he loves in truth, along with all who know the truth, because of the truth that remains in us and will be with us forever. Grace, mercy and peace will be with us from God the Father and from the Lord Jesus Christ, the Son of the Father, in truth and love. "I rejoice greatly that I have found some of your children walking in truth, even as we have been commanded by the Father." He asks her, not as a new commandment but the one they had from the beginning, "that we love one another." "This is love, that we should walk according to his commandments." Many deceivers have gone out into the world who do not confess that Jesus Christ came in the flesh; "This is the deceiver and the Antichrist." Watch yourselves, so that you do not lose what we worked for but receive a full reward. Whoever goes beyond and does not remain in the teaching of Christ does not have God; whoever remains in the teaching has both the Father and the Son. If anyone comes to you without this teaching, do not receive him into your house or greet him, for whoever welcomes him shares in his evil deeds. The elder has much more to write but would rather not use paper and ink; he hopes to come and speak face to face, so that their joy may be full. The children of your chosen sister greet you.',
+    keyInfo: ['From "the elder" (1:1)', 'To the chosen lady and her children (1:1)', 'The truth remains in us forever (1:2)', 'Grace, mercy and peace in truth and love (1:3)', 'Joy at children walking in truth (1:4)', 'Love one another, a command from the beginning (1:5)', 'Love means walking in His commandments (1:6)', 'Deceivers deny Jesus came in the flesh (1:7)', 'Watch yourselves for a full reward (1:8)', 'Remain in the teaching of Christ (1:9)', 'Don\'t welcome false teachers (1:10–11)', 'Hoping to speak face to face (1:12)'],
+    keyVerse: '1:6',
+    events: [
+      ['Greeting to the chosen lady in truth', '1:1–3'],
+      ['Joy that her children walk in truth', '1:4'],
+      ['Love one another by keeping His commands', '1:5–6'],
+      ['Warning about deceivers', '1:7–8'],
+      ['Don\'t welcome false teaching', '1:9–11'],
+      ['Hope to visit face to face', '1:12–13'],
+    ],
+    people: [
+      ['The elder', 'Writer, traditionally John the apostle', '1:1'],
+      ['The chosen lady', 'Recipient with her children, perhaps a church', '1:1'],
+      ['The deceivers', 'Do not confess Jesus Christ came in the flesh', '1:7'],
+      ['The chosen sister\'s children', 'Send greetings', '1:13'],
+    ],
+    quiz: [
+      Q(1, 'What does the writer call himself?', 'The elder', ['The apostle Paul', 'The prophet', 'The king'], '1:1', ['the elder', 'elder']),
+      Q(1, 'To whom is the letter written?', 'The chosen lady and her children', ['Gaius', 'Timothy', 'The church in Rome'], '1:1', ['the chosen lady', 'chosen lady']),
+      Q(1, 'What made the elder rejoice greatly?', 'Children walking in truth', ['A gift of money', 'A new church building', 'Good weather'], '1:4', ['children walking in truth']),
+      Q(1, 'What command did they have from the beginning?', 'Love one another', ['Build a temple', 'Fast twice a week', 'Go to Jerusalem'], '1:5', ['love one another']),
+      Q(1, 'How does the elder hope to speak instead of writing?', 'Face to face', ['By messenger', 'By another letter', 'Through a prophet'], '1:12', ['face to face']),
+      Q(2, 'What is love, according to 1:6?', 'Walking according to His commandments', ['A feeling only', 'Giving gifts', 'Saying kind words'], '1:6', [], true),
+      Q(2, 'What do the deceivers not confess?', 'That Jesus Christ came in the flesh', ['That God exists', 'That Moses lived', 'That Rome rules'], '1:7', [], true),
+      Q(2, 'What does the elder call such a deceiver?', 'The deceiver and the Antichrist', ['A brother', 'A prophet', 'A teacher'], '1:7', ['the antichrist', 'antichrist']),
+      Q(2, 'Whoever remains in the teaching of Christ has whom?', 'Both the Father and the Son', ['Only the angels', 'Only the apostles', 'No one'], '1:9', ['the father and the son']),
+      Q(2, 'What should they not do for someone without this teaching?', 'Receive him into the house or greet him', ['Pray for him', 'Speak to him at all', 'Give him a letter'], '1:10', [], true),
+      Q(2, 'Why didn\'t the elder want to write more?', 'He preferred not to use paper and ink', ['He was ill', 'He forgot', 'He was in prison'], '1:12', [], true),
+      Q(2, 'Who send greetings at the end?', 'The children of her chosen sister', ['The Italians', 'Gaius', 'The elders of Jerusalem'], '1:13', [], true),
+      Q(3, 'Who else loves the chosen lady besides the elder?', 'All who know the truth', ['The Romans', 'Diotrephes', 'No one'], '1:1', ['all who know the truth']),
+      Q(3, 'How long will the truth be with us, according to 1:2?', 'Forever', ['A year', 'Until death', 'A short time'], '1:2', ['forever']),
+      Q(3, 'What three blessings are in the greeting of 1:3?', 'Grace, mercy and peace', ['Faith, hope and love', 'Joy, peace and patience', 'Light, life and truth'], '1:3', ['grace mercy and peace', 'grace, mercy, peace']),
+      Q(3, 'By whom were they commanded to walk in truth?', 'The Father', ['Moses', 'The elders', 'Caesar'], '1:4', ['the father']),
+      Q(3, 'Is the elder giving a new commandment?', 'No, one they had from the beginning', ['Yes, brand new', 'Yes, from Rome', 'It is a secret one'], '1:5', [], true),
+      Q(3, 'Why should believers watch themselves, according to 1:8?', 'So they don\'t lose what was worked for, but get a full reward', ['To avoid taxes', 'To stay healthy', 'To get famous'], '1:8', [], true),
+      Q(3, 'What happens to someone who welcomes a false teacher?', 'He shares in his evil deeds', ['He is rewarded', 'He converts him', 'Nothing'], '1:11', ['he shares in his evil deeds', 'participates in his evil deeds']),
+      Q(3, 'Why does the elder want to visit, according to 1:12?', 'So their joy may be made full', ['To collect money', 'To appoint a bishop', 'To rebuke Diotrephes'], '1:12', [], true),
+    ],
+    tf: [
+      T(1, 'The elder rejoiced that some of her children walk in truth.', true, '1:4'),
+      T(1, 'The elder says deceivers confess that Jesus came in the flesh.', false, '1:7'),
+      T(2, 'Love means walking according to His commandments.', true, '1:6'),
+      T(2, 'The elder says to welcome anyone into your house, whatever they teach.', false, '1:10'),
+      T(2, 'Whoever does not remain in the teaching of Christ does not have God.', true, '1:9'),
+      T(3, 'The elder said he had many more things to write.', true, '1:12'),
+      T(3, 'The letter ends with greetings from Gaius.', false, '1:13'),
+      T(3, 'Grace, mercy and peace come from God the Father and the Lord Jesus Christ.', true, '1:3'),
+    ],
+  },
+};
