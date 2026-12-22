@@ -211,6 +211,11 @@ export const VERSES = {
   "24:3": "Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did,",
   "25:21": "The king of Babylon attacked them, and put them to death at Riblah in the land of Hamath. So Judah was carried away captive out of his land."
  },
+ "2peter": {
+  "1:21": "For no prophecy ever came by the will of man: but holy men of God spoke, being moved by the Holy Spirit.",
+  "2:9": "the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment,",
+  "3:9": "The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance."
+ },
  "2samuel": {
   "1:26": "I am distressed for you, my brother Jonathan. You have been very pleasant to me. Your love to me was wonderful, passing the love of women.",
   "2:4": "The men of Judah came, and there they anointed David king over the house of Judah. They told David, “The men of Jabesh Gilead were those who buried Saul.”",
