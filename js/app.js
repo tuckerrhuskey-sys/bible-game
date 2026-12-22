@@ -4,6 +4,7 @@ import { loadBook, hasDeep, chapterPack, bookPack } from './content.js';
 import { CHAPTER_GAMES, BOOK_GAMES, gameById } from './games/index.js';
 import * as store from './store.js';
 import { memoryRoute, resetMemory } from './memory/screens.js';
+import { peopleRoute, resetPeople } from './people/screens.js';
 
 const app = document.getElementById('app');
 const titleEl = document.getElementById('title');
@@ -13,7 +14,7 @@ const backBtn = document.getElementById('back');
 const MODES = [
   { id: 'books', name: 'Books of the Bible', icon: '📚', desc: 'Every book, chapter by chapter', route: '#/books' },
   { id: 'memory', name: 'Verse Memory', icon: '🧠', desc: 'Memorize verses and passages, with daily review', route: '#/memory' },
-  { name: 'Bible Characters', icon: '👤', soon: true },
+  { id: 'people', name: 'Bible Characters', icon: '👤', desc: 'Profiles, Who Am I?, family trees, and more', route: '#/people' },
   { name: 'Story Mode', icon: '🗺️', soon: true },
   { name: 'Geography & Maps', icon: '🌍', soon: true },
   { name: 'Covenants', icon: '🤝', soon: true },
@@ -235,10 +236,10 @@ function settings() {
     h('div', { class: 'card' }, h('h3', {}, 'About the verses'),
       h('p', {}, 'This app doesn\'t contain the Bible. The only Scripture text it shows is one key verse per chapter, plus a small set of famous verses and passages for Verse Memory, in the World English Bible (public domain). Everything else points you to the reference so you can read it yourself.')),
     h('div', { class: 'card' }, h('h3', {}, 'Reset progress'),
-      h('p', {}, 'Clears every checkmark and memorized verse on this device.'),
+      h('p', {}, 'Clears every checkmark, memorized verse, and character on this device.'),
       h('button', { class: 'btn secondary', onclick: (e) => {
         const b = e.currentTarget;
-        if (b.dataset.armed) { store.resetAll(); resetMemory(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
+        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
         b.dataset.armed = '1'; b.textContent = 'Tap again to confirm';
       } }, 'Reset all progress')),
   );
@@ -260,6 +261,7 @@ async function route({ keepScroll = false } = {}) {
   try {
     if (!parts.length) return home();
     if (parts[0] === 'settings') return settings();
+    if (parts[0] === 'people') { cleanup = (await peopleRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'memory') { cleanup = (await memoryRoute(app, parts.slice(1), setHeader)) || null; if (typeof cleanup !== 'function') cleanup = null; return; }
     if (parts[0] === 'books') return parts[1] ? testament(parts[1] === 'NT' ? 'NT' : 'OT') : booksHub();
     if (parts[0] === 'book') {
