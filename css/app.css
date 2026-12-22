@@ -216,3 +216,34 @@ input.answer:focus { border-color: var(--accent-2); }
 .levels button.on { background: var(--accent); color: #fff; }
 .levels-hint { font-size: 13px; color: var(--muted); text-align: center; margin-top: -4px; }
 .lvl-done { font-size: 12px; font-weight: 700; color: var(--good); }
+
+/* ---------- Verse Memory ---------- */
+.mem-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 12px; }
+.mem-stats > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; text-align: center; display: grid; }
+.mem-stats b { font-size: 22px; color: var(--accent); }
+.mem-stats span { font-size: 12px; color: var(--muted); }
+.tile.daily { border-color: var(--accent-2); }
+.tile.next { border-color: var(--accent-2); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-2) 30%, transparent); }
+.mem-ref { color: var(--accent); font-weight: 600; font-size: 15px; margin: 8px 2px 10px; }
+.mem-ref .translation { font-weight: 400; display: inline; }
+.badge.mem-learning { background: #e8d3a8; color: #6b4a12; }
+.badge.mem-learned { background: var(--good-bg); color: var(--good); }
+.badge.mem-memorized { background: var(--good); color: #fff; }
+.badge.mem-mastered { background: var(--accent); color: #fff; }
+.mem-review { font-size: 15px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.mem-review:last-child { border-bottom: 0; }
+.sub-label { font-size: 13px; color: var(--muted); margin: 0 2px 4px; }
+.verse sup { font-size: 12px; color: var(--muted); font-family: system-ui, sans-serif; }
+.verse.hint { font-size: 17px; letter-spacing: .04em; color: var(--muted); margin-bottom: 10px; }
+.bar.timer { height: 8px; margin: 12px 0; }
+.bar.timer > i { background: var(--accent-2); transition: width .1s linear; }
+.bank.big .word { font-size: 18px; padding: 12px 18px; }
+.tapword { cursor: pointer; border-radius: 6px; padding: 0 1px; }
+.tapword:active { background: color-mix(in srgb, var(--accent-2) 25%, transparent); }
+.tapword.no { background: var(--bad-bg); color: var(--bad); }
+.tapword.fixed { color: var(--good); font-weight: 700; }
+textarea.answer { width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); resize: vertical; margin-top: 10px; }
+textarea.answer:focus { outline: none; border-color: var(--accent-2); }
+.mk-ok { color: var(--good); }
+.mk-miss { color: var(--bad); text-decoration: underline wavy; }
+.verse + .choices, .verse + .bank, .question + .choices { margin-top: 12px; }
