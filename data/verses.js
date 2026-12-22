@@ -645,6 +645,13 @@ export const VERSES = {
   "65:17": "“For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind.",
   "66:2": "For my hand has made all these things, and so all these things came to be,” says Yahweh: “but I will look to this man, even to he who is poor and of a contrite spirit, and who trembles at my word."
  },
+ "james": {
+  "1:22": "But be doers of the word, and not only hearers, deluding your own selves.",
+  "2:17": "Even so faith, if it has no works, is dead in itself.",
+  "3:17": "But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy.",
+  "4:8": "Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded.",
+  "5:16": "Confess your offenses to one another, and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective."
+ },
  "jeremiah": {
   "1:5": "“Before I formed you in the womb, I knew you. Before you were born, I sanctified you. I have appointed you a prophet to the nations.”",
   "2:13": "“For my people have committed two evils: they have forsaken me, the spring of living waters, and cut out cisterns for themselves: broken cisterns that can’t hold water.",
