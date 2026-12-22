@@ -1000,6 +1000,9 @@ export const VERSES = {
  "obadiah": {
   "1:15": "For the day of Yahweh is near all the nations! As you have done, it will be done to you. Your deeds will return upon your own head."
  },
+ "philemon": {
+  "1:16": "no longer as a slave, but more than a slave, a beloved brother, especially to me, but how much rather to you, both in the flesh and in the Lord."
+ },
  "philippians": {
   "1:21": "For to me to live is Christ, and to die is gain.",
   "2:5": "Have this in your mind, which was also in Christ Jesus,",
