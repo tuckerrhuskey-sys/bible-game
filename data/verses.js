@@ -76,6 +76,13 @@ export const VERSES = {
   "21:19": "You shall speak to him, saying, ‘Yahweh says, “Have you killed and also taken possession?” ’ You shall speak to him, saying, ‘Yahweh says, “In the place where dogs licked the blood of Naboth, dogs will lick your blood, even yours.” ’ ”",
   "22:14": "Micaiah said, “As Yahweh lives, what Yahweh says to me, that I will speak.”"
  },
+ "1peter": {
+  "1:3": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,",
+  "2:9": "But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.",
+  "3:15": "But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,",
+  "4:8": "And above all things be earnest in your love among yourselves, for love covers a multitude of sins.",
+  "5:7": "casting all your worries on him, because he cares for you."
+ },
  "1samuel": {
   "1:27": "I prayed for this child, and Yahweh has given me my petition which I asked of him.",
   "2:30": "“Therefore Yahweh, the God of Israel, says, ‘I said indeed that your house and the house of your father should walk before me forever.’ But now Yahweh says, ‘Far be it from me; for those who honor me I will honor, and those who despise me will be cursed.",
