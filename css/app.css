@@ -271,3 +271,17 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .ftree .blank { min-width: 60px; }
 .ftree + .bank { margin-top: 14px; }
 .kv a, .who-card a, .app-book a { color: var(--accent); text-decoration-color: var(--accent-2); }
+
+/* Story / Timeline */
+.badge.st-date { background: var(--line); color: var(--muted); font-weight: 600; white-space: nowrap; }
+.badge.st-cleared { background: var(--good-bg); color: var(--good); }
+.badge.st-mastered { background: var(--accent); color: #fff; }
+.st-list { margin: 0; padding-left: 28px; }
+.st-ev { padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.st-ev:last-child { border-bottom: 0; }
+.st-ev.key > div:first-child { font-weight: 700; }
+.st-meta { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.st-meta a { color: var(--accent); }
+.st-prompt { margin-bottom: 12px; }
+.st-tester { margin-top: 18px; opacity: .85; }
+.st-mod { border-color: var(--gold); }

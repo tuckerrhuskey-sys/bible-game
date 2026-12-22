@@ -213,7 +213,7 @@ export const matchup = {
 };
 
 // ---------- 4. Life in Order ----------
-function dragList(list, getItems, setItems) {
+export function dragList(list, getItems, setItems) {
   const enable = (row) => {
     row.addEventListener('pointerdown', (down) => {
       if (down.button !== 0) return;
