@@ -546,6 +546,21 @@ export const VERSES = {
   "1:5": "Now therefore this is what Yahweh of Armies says: Consider your ways.",
   "2:9": "‘The latter glory of this house will be greater than the former,’ says Yahweh of Armies; ‘and in this place I will give peace,’ says Yahweh of Armies.”"
  },
+ "hebrews": {
+  "1:3": "His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,",
+  "2:18": "For in that he himself has suffered being tempted, he is able to help those who are tempted.",
+  "3:13": "but exhort one another day by day, so long as it is called “today”, lest any one of you be hardened by the deceitfulness of sin.",
+  "4:12": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.",
+  "5:9": "Having been made perfect, he became to all of those who obey him the author of eternal salvation,",
+  "6:19": "This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil;",
+  "7:25": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.",
+  "8:10": "“For this is the covenant that I will make with the house of Israel. After those days,” says the Lord; “I will put my laws into their mind, I will also write them on their heart. I will be their God, and they will be my people.",
+  "9:28": "so Christ also, having been offered once to bear the sins of many, will appear a second time, without sin, to those who are eagerly waiting for him for salvation.",
+  "10:23": "let’s hold fast the confession of our hope without wavering; for he who promised is faithful.",
+  "11:6": "Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him.",
+  "12:2": "looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.",
+  "13:8": "Jesus Christ is the same yesterday, today, and forever."
+ },
  "hosea": {
   "1:10": "Yet the number of the children of Israel will be as the sand of the sea, which can’t be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
   "2:19": "I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion.",
