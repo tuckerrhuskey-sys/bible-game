@@ -247,3 +247,27 @@ textarea.answer:focus { outline: none; border-color: var(--accent-2); }
 .mk-ok { color: var(--good); }
 .mk-miss { color: var(--bad); text-decoration: underline wavy; }
 .verse + .choices, .verse + .bank, .question + .choices { margin-top: 12px; }
+
+/* ---------- Bible Characters ---------- */
+.badge.ppl-studied { background: #e8d3a8; color: #6b4a12; }
+.badge.ppl-learned { background: var(--good-bg); color: var(--good); }
+.badge.ppl-mastered { background: var(--accent); color: #fff; }
+.who-card { margin-bottom: 12px; }
+.who-worth { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+ol.who-clues { margin: 0; padding-left: 22px; font-size: 18px; line-height: 1.45; }
+ol.who-clues li { margin: 6px 0; }
+ol.who-clues li:last-child { font-weight: 600; }
+details.more { margin-top: 12px; }
+details.more > summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 10px 4px; list-style-position: inside; }
+details.more > .list, details.more > .card { margin-top: 6px; }
+.app-book h3 { font-size: 16px; }
+.ftree { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; font-size: 16px; line-height: 1.5; overflow-x: auto; }
+.fnode { white-space: nowrap; padding: 3px 0; }
+.fnode.fsep { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.fline { color: var(--muted); }
+.fname { font-weight: 600; }
+.fname.ok { color: var(--good); }
+.fhint, .fsp { color: var(--muted); font-size: 14px; }
+.ftree .blank { min-width: 60px; }
+.ftree + .bank { margin-top: 14px; }
+.kv a, .who-card a, .app-book a { color: var(--accent); text-decoration-color: var(--accent-2); }
