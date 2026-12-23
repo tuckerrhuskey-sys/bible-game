@@ -1,0 +1,25 @@
+// Greek: the gospel and salvation.
+import { K, W, U } from './helpers.js';
+
+export default {
+  name: 'Gospel & Salvation', icon: '📣', lang: 'grk',
+  intro: 'The good news is told with a cluster of rich words: grace, ransom, redemption, justified, reconciled, resurrection. Each comes from a different part of everyday life, like the slave market, the courtroom, the temple, and broken friendships, to show what Jesus did.',
+  words: [
+    K('εὐαγγέλιον', 'euangelion', 'yoo-ahn-GEL-ee-on', 'good news, gospel', ['gospel'], 'Good news, like a herald announcing a victory. "Evangelist" comes from it.', [U('Mark 1:1', 'The beginning of the [gospel] of Jesus Christ'), U('Romans 1:16', 'I am not ashamed of the [gospel]')]),
+    K('σωτηρία', 'sōtēria', 'soh-tay-REE-ah', 'salvation, rescue', ['salvation'], 'Rescue and safety: being saved from sin and its penalty, and made whole.', [U('Acts 4:12', 'there is [salvation] in no one else'), U('Romans 1:16', 'it is the power of God for [salvation]')]),
+    K('σῴζω', 'sōzō', 'SOH-zoh', 'to save, heal, make whole', ['saved', 'save', 'made you well'], 'The same verb can mean save, heal, or rescue. "Your faith has made you well" uses it.', [U('Mark 5:34', 'Daughter, your faith has [made you well]'), U('Ephesians 2:8', 'by grace you have been [saved] through faith')]),
+    W('λύτρον', 'lytron', 'LOO-tron', 'ransom (price to free a slave)', ['ransom'], 'The price paid to free a captive or a slave.', [U('Mark 10:45', 'to give his life as a [ransom] for many')]),
+    W('ἀπολύτρωσις', 'apolytrōsis', 'ah-poh-LOO-troh-sis', 'redemption, release by payment', ['redemption'], 'Being set free because the price was paid.', [U('Ephesians 1:7', 'In him we have [redemption] through his blood'), U('Romans 3:24', 'through the [redemption] that is in Christ Jesus')]),
+    W('ἱλαστήριον', 'hilastērion', 'hil-ahs-TAY-ree-on', 'atoning sacrifice, mercy seat', ['propitiation', 'mercy seat'], 'The Greek Old Testament\'s word for the ark\'s mercy seat. Paul uses it for Jesus, the place where sin is atoned for.', [U('Romans 3:25', 'whom God put forward as a [propitiation] by his blood'), U('Hebrews 9:5', 'the cherubim of glory overshadowing the [mercy seat]')]),
+    K('καταλλάσσω', 'katallassō', 'kah-tah-LAHS-soh', 'to reconcile, make friends again', ['reconciled'], 'To turn enemies into friends.', [U('2 Corinthians 5:18', 'God, who through Christ [reconciled] us to himself'), U('Romans 5:10', 'we were [reconciled] to God by the death of his Son')]),
+    K('δικαιόω', 'dikaioō', 'dik-eye-OH-oh', 'to justify, declare righteous', ['justified'], 'A courtroom word: to declare someone in the right.', [U('Romans 5:1', 'since we have been [justified] by faith'), U('Galatians 2:16', 'a person is not [justified] by works of the law')]),
+    K('δικαιοσύνη', 'dikaiosynē', 'dik-eye-oh-SOO-nay', 'righteousness, justice', ['righteousness'], 'Being right with God and doing right. It is the Greek partner of Hebrew tsedaqah.', [U('Matthew 6:33', 'seek first the kingdom of God and his [righteousness]'), U('Romans 1:17', 'in it the [righteousness] of God is revealed')]),
+    K('χάρις', 'charis', 'KHAH-ris', 'grace, undeserved favor, gift', ['grace'], 'Free, undeserved kindness. "Gifts" (charismata) and "thanks" (eucharistia) come from the same root.', [U('Ephesians 2:8', 'by [grace] you have been saved through faith'), U('John 1:14', 'full of [grace] and truth')]),
+    K('ἄφεσις', 'aphesis', 'AH-feh-sis', 'forgiveness, release', ['forgiveness', 'liberty'], 'A letting go: canceling a debt or freeing a prisoner.', [U('Ephesians 1:7', 'the [forgiveness] of our trespasses'), U('Luke 4:18', 'to proclaim [liberty] to the captives')]),
+    W('ἀφίημι', 'aphiēmi', 'ah-FEE-ay-mee', 'to forgive, let go, leave', ['forgive', 'left'], 'To send away or release. It is used for forgiving sins and for the disciples leaving their nets.', [U('Matthew 6:12', 'and [forgive] us our debts'), U('Mark 1:18', 'immediately they [left] their nets and followed him')]),
+    W('αἷμα', 'haima', 'HIGH-mah', 'blood', ['blood'], 'Blood. Christ\'s blood is the price of the new covenant.', [U('Hebrews 9:22', 'without the shedding of [blood] there is no forgiveness'), U('Luke 22:20', 'This cup... is the new covenant in my [blood]')]),
+    W('σταυρός', 'stauros', 'stow-ROSS', 'cross', ['cross'], 'An upright stake or cross, used by Rome for execution.', [U('Luke 9:23', 'let him deny himself and take up his [cross] daily'), U('1 Corinthians 1:18', 'the word of the [cross] is folly to those who are perishing')]),
+    K('ἀνάστασις', 'anastasis', 'ah-NAH-stah-sis', 'resurrection, standing up again', ['resurrection'], 'Literally "standing up again." It is the center of Christian hope.', [U('John 11:25', 'I am the [resurrection] and the life'), U('1 Corinthians 15:42', 'So is it with the [resurrection] of the dead')]),
+    W('ἐγείρω', 'egeirō', 'eh-GAY-roh', 'to raise, wake up', ['risen', 'raised'], 'To wake someone or raise them up. The angel used it at the empty tomb.', [U('Matthew 28:6', 'He is not here, for he has [risen]'), U('1 Corinthians 15:4', 'that he was [raised] on the third day')]),
+  ],
+};
