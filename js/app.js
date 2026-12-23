@@ -13,6 +13,7 @@ import { historyRoute, resetHistory } from './history/screens.js';
 import { covenantsRoute, resetCovenants } from './covenants/screens.js';
 import { themesRoute, resetThemes } from './themes/screens.js';
 import { genreRoute, resetGenre } from './genre/screens.js';
+import { wordsRoute, resetWords } from './words/screens.js';
 
 const app = document.getElementById('app');
 const titleEl = document.getElementById('title');
@@ -29,8 +30,8 @@ const MODES = [
   { id: 'history', name: 'History & Culture', icon: '🏛️', desc: 'Empires, customs, the Temple, and archaeology, era by era', route: '#/history' },
   { id: 'covenants', name: 'Covenants', icon: '🤝', desc: 'Noah, Abraham, Moses, David, the New Covenant, and how they connect', route: '#/covenants' },
   { id: 'themes', name: 'Themes', icon: '🎯', desc: 'Trace big ideas like grace and the Lamb from Genesis to Revelation', route: '#/themes' },
-  { name: 'Hebrew & Greek', icon: 'א', soon: true },
   { id: 'genre', name: 'Genres', icon: '🏷️', desc: 'Read poetry, law, prophecy, parables, and letters the way they were written', route: '#/genre' },
+  { id: 'words', name: 'Hebrew & Greek', icon: 'א', desc: 'Key words under the English, word families, and name meanings', route: '#/words' },
 ];
 
 // ---------- progress helpers ----------
@@ -244,10 +245,10 @@ function settings() {
     h('div', { class: 'card' }, h('h3', {}, 'About the verses'),
       h('p', {}, 'This app doesn\'t contain the Bible. The only Scripture text it shows is one key verse per chapter, plus a small set of famous verses and passages for Verse Memory, single verses for the Themes fill-in game, and about 50 single verses for the Genres mode\'s Parallelism Puzzles, in the World English Bible (public domain). Everything else points you to the reference so you can read it yourself.')),
     h('div', { class: 'card' }, h('h3', {}, 'Reset progress'),
-      h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, prophecy, history fact, covenant, theme, reflection, and genre on this device.'),
+      h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, prophecy, history fact, covenant, theme, reflection, genre, and Hebrew & Greek word on this device.'),
       h('button', { class: 'btn secondary', onclick: (e) => {
         const b = e.currentTarget;
-        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); resetHistory(); resetCovenants(); resetThemes(); resetGenre(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
+        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); resetHistory(); resetCovenants(); resetThemes(); resetGenre(); resetWords(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
         b.dataset.armed = '1'; b.textContent = 'Tap again to confirm';
       } }, 'Reset all progress')),
   );
@@ -273,6 +274,7 @@ async function route({ keepScroll = false } = {}) {
     if (parts[0] === 'covenants') { cleanup = (await covenantsRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'themes') { cleanup = (await themesRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'genre') { cleanup = (await genreRoute(app, parts.slice(1), setHeader)) || null; return; }
+    if (parts[0] === 'words') { cleanup = (await wordsRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'prophecy') { cleanup = (await prophecyRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'map') { cleanup = (await mapRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'story') { cleanup = (await storyRoute(app, parts.slice(1), setHeader)) || null; return; }
