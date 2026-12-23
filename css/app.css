@@ -356,3 +356,12 @@ details.more > .list, details.more > .card { margin-top: 6px; }
   .mp-pin-label { fill: #d6f5e2; stroke: #1b1713; }
   .mp-zbtn { background: rgba(38, 32, 26, .92); color: #f1e9dd; }
 }
+
+/* Prophecy & Fulfillment */
+.pr-list { margin: 0; padding-left: 0; list-style: none; }
+.pr-item { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.pr-item:last-child { border-bottom: 0; }
+.pr-item.key .pr-ot { font-weight: 700; }
+.pr-item .ref { margin-right: 4px; }
+.pr-nt { margin-top: 3px; padding-left: 10px; }
+.pr-item.seen .pr-ot::after { content: ' ✓'; color: var(--good); font-weight: 700; }
