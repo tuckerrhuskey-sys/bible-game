@@ -11,6 +11,7 @@ import { comboRoute, resetCombo } from './combo/screens.js';
 import { prophecyRoute, resetProphecy } from './prophecy/screens.js';
 import { historyRoute, resetHistory } from './history/screens.js';
 import { covenantsRoute, resetCovenants } from './covenants/screens.js';
+import { themesRoute, resetThemes } from './themes/screens.js';
 
 const app = document.getElementById('app');
 const titleEl = document.getElementById('title');
@@ -26,7 +27,7 @@ const MODES = [
   { id: 'prophecy', name: 'Prophecy & Fulfillment', icon: '🔮', desc: 'Old Testament promises and where they come true', route: '#/prophecy' },
   { id: 'history', name: 'History & Culture', icon: '🏛️', desc: 'Empires, customs, the Temple, and archaeology, era by era', route: '#/history' },
   { id: 'covenants', name: 'Covenants', icon: '🤝', desc: 'Noah, Abraham, Moses, David, the New Covenant, and how they connect', route: '#/covenants' },
-  { name: 'Themes', icon: '🎯', soon: true },
+  { id: 'themes', name: 'Themes', icon: '🎯', desc: 'Trace big ideas like grace and the Lamb from Genesis to Revelation', route: '#/themes' },
   { name: 'Hebrew & Greek', icon: 'א', soon: true },
   { name: 'Genres', icon: '🏷️', soon: true },
 ];
@@ -240,12 +241,12 @@ function settings() {
       h('ol', { class: 'tight' }, h('li', {}, 'Open this page in Safari.'), h('li', {}, 'Tap the Share button (square with an arrow).'), h('li', {}, 'Tap "Add to Home Screen", then "Add".')),
       h('p', { class: 'sub' }, 'It then opens like an app and works offline.')),
     h('div', { class: 'card' }, h('h3', {}, 'About the verses'),
-      h('p', {}, 'This app doesn\'t contain the Bible. The only Scripture text it shows is one key verse per chapter, plus a small set of famous verses and passages for Verse Memory, in the World English Bible (public domain). Everything else points you to the reference so you can read it yourself.')),
+      h('p', {}, 'This app doesn\'t contain the Bible. The only Scripture text it shows is one key verse per chapter, plus a small set of famous verses and passages for Verse Memory and single verses for the Themes fill-in game, in the World English Bible (public domain). Everything else points you to the reference so you can read it yourself.')),
     h('div', { class: 'card' }, h('h3', {}, 'Reset progress'),
-      h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, prophecy, history fact, and covenant on this device.'),
+      h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, prophecy, history fact, covenant, and theme on this device.'),
       h('button', { class: 'btn secondary', onclick: (e) => {
         const b = e.currentTarget;
-        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); resetHistory(); resetCovenants(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
+        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); resetHistory(); resetCovenants(); resetThemes(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
         b.dataset.armed = '1'; b.textContent = 'Tap again to confirm';
       } }, 'Reset all progress')),
   );
@@ -269,6 +270,7 @@ async function route({ keepScroll = false } = {}) {
     if (parts[0] === 'settings') return settings();
     if (parts[0] === 'history') { cleanup = (await historyRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'covenants') { cleanup = (await covenantsRoute(app, parts.slice(1), setHeader)) || null; return; }
+    if (parts[0] === 'themes') { cleanup = (await themesRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'prophecy') { cleanup = (await prophecyRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'map') { cleanup = (await mapRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'story') { cleanup = (await storyRoute(app, parts.slice(1), setHeader)) || null; return; }
