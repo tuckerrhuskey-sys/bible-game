@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever files change so phones pick up the update.
-const VERSION = 'v73';
+const VERSION = 'v74';
 const CACHE = `bible-game-${VERSION}`;
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
@@ -7,6 +7,7 @@ const CORE = [
   'js/games/index.js', 'js/games/common.js', 'js/games/summary.js', 'js/games/quiz.js', 'js/games/typing.js',
   'js/games/flashcards.js', 'js/games/people.js', 'js/games/order.js', 'js/games/keyverse.js',
   'js/games/truefalse.js', 'js/games/chaptermatch.js',
+  'js/combo/data.js', 'js/combo/store.js', 'js/combo/games.js', 'js/combo/screens.js', 'data/combo/clues.js', 'data/combo/links.js',
   'js/people/data.js', 'js/people/store.js', 'js/people/games.js', 'js/people/screens.js',
   'data/people/helpers.js', 'data/people/all.js', 'data/people/index.js', 'data/people/trees.js', 'data/people/beginnings.js', 'data/people/patriarchs.js', 'data/people/exodus.js', 'data/people/judges.js', 'data/people/united.js', 'data/people/divided.js', 'data/people/exile.js', 'data/people/gospels.js', 'data/people/church.js',
   'js/story/data.js', 'js/story/store.js', 'js/story/games.js', 'js/story/screens.js',
