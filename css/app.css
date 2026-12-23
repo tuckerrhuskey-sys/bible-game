@@ -386,3 +386,10 @@ details.more > .list, details.more > .card { margin-top: 6px; }
   box-shadow: inset 5px 0 0 var(--fc), inset 9px 0 0 var(--ac); }
 .gn-book.seen::after { content: '✓'; position: absolute; top: 4px; right: 6px; color: var(--good); font-weight: 700; }
 .gn-bfam { font-size: 12px; font-weight: 400; }
+
+/* ---------- Old + New Combo ---------- */
+.cb-head { display: flex; justify-content: space-between; align-items: center; }
+.cb-all { border: 0; background: none; color: var(--accent); font-weight: 600; font-size: 14px; padding: 8px 4px; cursor: pointer; }
+.cb-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+.cb-wrap .mp-chip { font-size: 15px; padding: 9px 14px; }
+.cb-done { position: sticky; bottom: calc(env(safe-area-inset-bottom) + 10px); margin-top: 18px; }
