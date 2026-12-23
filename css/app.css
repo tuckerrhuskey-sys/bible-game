@@ -365,3 +365,26 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .pr-item .ref { margin-right: 4px; }
 .pr-nt { margin-top: 3px; padding-left: 10px; }
 .pr-item.seen .pr-ot::after { content: ' ✓'; color: var(--good); font-weight: 700; }
+
+/* ---------- History & Culture ---------- */
+.hc-card h3 { margin: 0 0 6px; font-size: 17px; }
+.hc-card p { margin: 0 0 8px; line-height: 1.5; }
+.hc-card.read h3 { color: var(--good); }
+.hc-find { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.hc-find:last-child { border-bottom: 0; }
+.hc-find .name { font-weight: 700; }
+.hc-find:not(.got) { color: var(--muted); }
+.tab-wrap { display: flex; justify-content: center; margin: 8px 0 0; }
+.tab-plan { width: 100%; max-width: 320px; height: auto; touch-action: manipulation; }
+.tab-court { fill: var(--card); stroke: var(--accent-2); stroke-width: 1.5; }
+.tab-tent { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.tab-holy { fill: var(--bg); stroke: var(--accent); stroke-width: 1; }
+.tab-lbl { font-size: 8px; fill: var(--muted); text-anchor: middle; }
+.tab-slot { cursor: pointer; outline: none; }
+.tab-slot rect { fill: var(--bg); stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 2; transition: fill .15s; }
+.tab-slot text { font-size: 8px; font-weight: 700; fill: var(--muted); text-anchor: middle; pointer-events: none; }
+.tab-slot:focus-visible rect { stroke: var(--accent); stroke-width: 2; }
+.tab-slot.placed rect { fill: var(--gold); stroke: var(--accent); stroke-dasharray: none; }
+.tab-slot.placed text { fill: #fff; }
+.tab-slot.miss rect { fill: var(--bad-bg); stroke: var(--bad); }
+.tab-slot.hint:not(.placed) rect { stroke: var(--good); stroke-width: 2; stroke-dasharray: none; }
