@@ -7,14 +7,15 @@ export const isTypeable = (q) => !q.noType && q.a.length <= 30;
 const DIFF_LABEL = { 2: 'Medium', 3: 'Hard' };
 
 // Renders one question. Multiple choice, or (Hard mode) a typed answer with no options shown.
-// Calls done(correct) once answered; returns nothing.
+// Calls onAnswer(correct) once answered; returns nothing.
+// Optional on q: from (a badge saying where it's from), why (shown after answering), match(typed) (custom check).
 export function askQuestion(root, pack, q, { typed, header, onAnswer, nextLabel, onNext }) {
   const next = h('button', { class: 'btn', hidden: true, onclick: onNext }, nextLabel);
   const fb = h('div');
   let answered = false;
   const reveal = (ok) => {
     answered = true;
-    fb.replaceChildren(feedback(ok, pack, q.r, ok && !typed ? null : `Answer: ${q.a}`));
+    fb.replaceChildren(feedback(ok, pack, q.r, [ok && !typed ? null : h('div', {}, `Answer: ${q.a}`), q.why ? h('div', {}, q.why) : null]));
     next.hidden = false;
     onAnswer(ok);
   };
@@ -27,7 +28,7 @@ export function askQuestion(root, pack, q, { typed, header, onAnswer, nextLabel,
       if (answered) return;
       if (!giveUp && !input.value.trim()) return input.focus();
       input.disabled = true; check.hidden = true; skip.hidden = true;
-      reveal(!giveUp && answerMatches(input.value, [q.a, ...q.alt]));
+      reveal(!giveUp && (q.match ? q.match(input.value) : answerMatches(input.value, [q.a, ...q.alt])));
       next.focus();
     };
     check.addEventListener('click', () => go(false));
@@ -51,6 +52,7 @@ export function askQuestion(root, pack, q, { typed, header, onAnswer, nextLabel,
   }
   add(root, header,
     h('div', { class: 'qtags' },
+      q.from ? h('span', { class: 'badge' }, q.from) : null,
       pack.scope === 'book' && q.ch ? h('span', { class: 'badge' }, `Chapter ${q.ch}`) : null,
       DIFF_LABEL[q.d] ? h('span', { class: `badge lvl${q.d}` }, DIFF_LABEL[q.d]) : null),
     h('div', { class: 'question' }, q.q), body, fb, next);
