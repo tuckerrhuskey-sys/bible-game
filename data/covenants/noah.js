@@ -1,0 +1,58 @@
+// Covenants: Noah (Genesis 6–9).
+import { S, C, F } from './helpers.js';
+import { Q } from '../helpers.js';
+
+export default {
+  name: 'The Covenant with Noah', short: 'Noah', icon: '🌈', main: true,
+  by: 'noah', withWhom: 'Noah, his descendants, and every living creature', key: 'Genesis 9:8–17', sign: 'The rainbow',
+  intro: 'The first time the Bible uses the word "covenant" is with Noah, before the flood. Afterward God makes an everlasting covenant with Noah, his offspring, every living creature, and the earth itself: never again will a flood destroy all life. It keeps the world steady so the rest of God\'s plan can unfold.',
+  read: [['The flood', 'Genesis 6–8'], ['The covenant and its sign', 'Genesis 9:1–17'], ['Looking back on it', 'Isaiah 54:9–10; 1 Peter 3:18–22']],
+  promises: [
+    S('I will establish my covenant with you (said before the flood)', 'Genesis 6:18'),
+    S('Seedtime and harvest, summer and winter will not stop', 'Genesis 8:22'),
+    S('Be fruitful and fill the earth', 'Genesis 9:1'),
+    S('Every moving thing is food, but don\'t eat meat with its blood', 'Genesis 9:3–4'),
+    S('Whoever sheds human blood, by man his blood will be shed', 'Genesis 9:6'),
+    S('Never again will a flood destroy all life on earth', 'Genesis 9:11'),
+    S('The bow in the clouds is the sign of the everlasting covenant', 'Genesis 9:13–16'),
+  ],
+  clues: [
+    C('sign', 'A bow set in the clouds', 'Genesis 9:13'),
+    C('promise', 'Never again will a flood destroy the earth', 'Genesis 9:11'),
+    C('promise', 'Seedtime and harvest, cold and heat will not cease', 'Genesis 8:22'),
+    C('who', 'Made with every living creature, not only people', 'Genesis 9:10'),
+    C('event', 'God smells the pleasing aroma of a burnt offering after the waters dry up', 'Genesis 8:20–21'),
+    C('promise', 'You may eat animals, but not with their lifeblood in them', 'Genesis 9:3–4'),
+    C('place', 'Given after the ark rests on the mountains of Ararat', 'Genesis 8:4'),
+    C('nt', 'Isaiah: as I swore the waters would not return, I will not be angry with you', 'Isaiah 54:9'),
+  ],
+  quiz: [
+    Q(1, 'What is the sign of the covenant with Noah?', 'A rainbow in the clouds', ['Circumcision on the eighth day', 'Keeping the Sabbath day', 'A pillar of cloud and fire'], 'Genesis 9:13', ['rainbow', 'the rainbow', 'a rainbow', 'bow', 'the bow']),
+    Q(1, 'What does God promise never to do again?', 'Destroy all life with a flood', ['Speak to people in dreams', 'Choose a single nation', 'Send famine on the land'], 'Genesis 9:11', ['flood the earth', 'send a flood'], true),
+    Q(1, 'Who is the covenant made with, besides Noah and his family?', 'Every living creature', ['The angels in heaven', 'The kings of the nations', 'Only the clean animals'], 'Genesis 9:9–10', ['every living creature', 'animals', 'all living creatures']),
+    Q(1, 'Where did the ark come to rest?', 'The mountains of Ararat', ['The heights of Sinai', 'The hills of Moriah', 'The slopes of Carmel'], 'Genesis 8:4', ['ararat', 'mount ararat']),
+    Q(1, 'What did Noah build first when he came out of the ark?', 'An altar to the LORD', ['A house for his family', 'A vineyard and a winepress', 'A tower to reach heaven'], 'Genesis 8:20', ['altar', 'an altar']),
+    Q(1, 'What new food did God give Noah after the flood?', 'Every moving animal', ['Manna from heaven', 'Only seeds and fruit', 'Fish from the sea alone'], 'Genesis 9:3', ['animals', 'meat']),
+    Q(1, 'How long does God say the covenant with Noah lasts?', 'For all generations, forever', ['Until the Law is given', 'For forty years', 'As long as Noah lives'], 'Genesis 9:12', ['forever', 'everlasting'], true),
+    Q(2, 'In which chapter does the word "covenant" first appear in the Bible?', 'Genesis 6', ['Genesis 3', 'Genesis 12', 'Genesis 15'], 'Genesis 6:18', ['6', 'genesis 6']),
+    Q(2, 'What were people still not allowed to eat with the meat?', 'Its lifeblood', ['Its fat', 'Its bones', 'Its skin'], 'Genesis 9:4', ['blood', 'the blood', 'lifeblood']),
+    Q(2, 'Why does Genesis 9:6 say murder must be punished?', 'Humans are made in God\'s image', ['The ground cries out for justice', 'Noah was made the first judge', 'The Law of Moses demands it'], 'Genesis 9:6', [], true),
+    Q(2, 'What does God promise will not stop "while the earth remains"?', 'Seedtime and harvest, cold and heat', ['Prophets and kings in Israel', 'Rain on the land every season', 'Sacrifice and offering each day'], 'Genesis 8:22', [], true),
+    Q(2, 'What does God say He will do when He sees the bow in the clouds?', 'Remember His covenant', ['Send rain on the land', 'Forgive all their sins', 'Call Noah up to heaven'], 'Genesis 9:15–16', ['remember', 'remember the covenant', 'remember his covenant']),
+    Q(2, 'What does God call this covenant in Genesis 9:16?', 'Everlasting', ['New', 'Holy', 'Royal'], 'Genesis 9:16', ['everlasting covenant', 'an everlasting covenant']),
+    Q(2, 'What did God smell that led Him to promise never to curse the ground again?', 'The aroma of Noah\'s offering', ['The incense in the ark', 'The flowers after the rain', 'The smoke of the cities'], 'Genesis 8:21', [], true),
+    Q(3, 'Which prophet compares God\'s promise of peace to His oath in the days of Noah?', 'Isaiah', ['Jeremiah', 'Ezekiel', 'Hosea'], 'Isaiah 54:9'),
+    Q(3, 'What does 1 Peter 3:21 say the flood waters picture?', 'Baptism', ['The Red Sea', 'The Jordan River', 'The Day of Atonement'], '1 Peter 3:20–21'),
+    Q(3, 'How many people were saved in the ark, according to 1 Peter 3:20?', 'Eight', ['Six', 'Ten', 'Twelve'], '1 Peter 3:20', ['8']),
+    Q(3, 'Jesus says the days before His coming will be like the days of whom?', 'Noah', ['Lot', 'Moses', 'Elijah'], 'Matthew 24:37'),
+    Q(3, 'Which New Testament book calls Noah "a preacher of righteousness"?', '2 Peter', ['Hebrews', 'Jude', 'James'], '2 Peter 2:5'),
+    Q(3, 'Hebrews 11:7 says Noah, by building the ark, became an heir of what?', 'The righteousness by faith', ['The land of promise', 'The kingdom of priests', 'The blessing of Abraham'], 'Hebrews 11:7', ['righteousness']),
+  ],
+  fulfill: [
+    F('Genesis 8:22', 'Seedtime and harvest will not cease', 'Acts 14:17', 'God shows His goodness with rain and fruitful seasons', true),
+    F('Genesis 7:23', 'Only Noah and those with him survive the waters', '1 Peter 3:20–21', 'The flood pictures the baptism that now saves', true),
+    F('Genesis 6:5–7', 'People go on in evil until the flood comes', 'Matthew 24:37–39', 'So it will be when the Son of Man comes', false),
+    F('Genesis 9:13', 'A bow in the clouds is the covenant sign', 'Revelation 4:3', 'A rainbow circles the throne of God', false),
+    F('Genesis 9:11', 'Never again will water destroy the earth', '2 Peter 3:5–7', 'The present world is kept for fire and judgment', false),
+  ],
+};
