@@ -389,6 +389,31 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .tab-slot.miss rect { fill: var(--bad-bg); stroke: var(--bad); }
 .tab-slot.hint:not(.placed) rect { stroke: var(--good); stroke-width: 2; stroke-dasharray: none; }
 
+/* ---------- Covenants ---------- */
+.cv-map { display: grid; gap: 0; margin: 0 0 14px; }
+.cv-node { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; color: inherit;
+  background: linear-gradient(90deg, var(--good-bg) var(--fill, 0%), var(--card) var(--fill, 0%)); }
+.cv-node.extra { margin: 0 18px; }
+.cv-node.st-cleared { border-color: var(--good); }
+.cv-node.st-mastered { border-color: var(--accent); background: var(--accent); color: #fff; }
+.cv-node.st-mastered small { color: #fff; opacity: .9; }
+.cv-node .cv-icon { font-size: 24px; width: 30px; text-align: center; }
+.cv-node .cv-body { display: grid; }
+.cv-node small { color: var(--muted); font-size: 13px; }
+.cv-node.cv-end { background: var(--card); border-style: dashed; }
+.cv-node.cv-end.st-mastered { background: var(--accent); border-style: solid; }
+.cv-link { margin-left: 26px; border-left: 3px dotted var(--line); padding: 6px 0 6px 16px; font-size: 13px; color: var(--muted); }
+.cv-link.lit { border-left: 3px solid var(--good); }
+.cv-pieces { display: grid; gap: 10px; }
+.cv-piece { border: 1px solid var(--line); border-radius: 12px; padding: 10px; background: var(--card); }
+.cv-piece.ok { border-color: var(--good); background: var(--good-bg); }
+.cv-piece.no { border-color: var(--bad); background: var(--bad-bg); }
+.cv-piece-t { font-size: 15px; margin-bottom: 8px; }
+.cv-kind { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.cv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cv-chip { border: 1px solid var(--line); background: var(--bg, #fff); color: inherit; border-radius: 999px; padding: 6px 10px; font-size: 14px; cursor: pointer; font-family: inherit; }
+.cv-chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cv-fix { margin-top: 6px; font-size: 14px; }
 /* ---------- Old + New Combo ---------- */
 .cb-head { display: flex; justify-content: space-between; align-items: center; }
 .cb-all { border: 0; background: none; color: var(--accent); font-weight: 600; font-size: 14px; padding: 8px 4px; cursor: pointer; }

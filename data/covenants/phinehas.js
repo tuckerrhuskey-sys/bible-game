@@ -1,0 +1,55 @@
+// Covenants: Phinehas and the priesthood (Numbers 25).
+import { S, C, F } from './helpers.js';
+import { Q } from '../helpers.js';
+
+export default {
+  name: 'The Priestly Covenant', short: 'Phinehas', icon: '🔥', main: false,
+  by: 'phinehas', withWhom: 'Phinehas, Aaron\'s grandson, and his descendants', key: 'Numbers 25:10–13', sign: '',
+  intro: 'At Peor, Israel falls into idolatry and sexual sin with Moab, and a plague breaks out. Phinehas, the grandson of Aaron, acts with zeal for God and the plague stops. God gives him a "covenant of peace" and a lasting priesthood. Later prophets tie this priestly covenant to David\'s, and Hebrews shows Jesus as the priest who serves forever.',
+  read: [['The sin at Peor', 'Numbers 25'], ['Remembered in song', 'Psalms 106:28–31'], ['Priests and kings together', 'Jeremiah 33:14–22'], ['The covenant with Levi', 'Malachi 2:1–9'], ['A better priest', 'Hebrews 7']],
+  promises: [
+    S('I give him my covenant of peace', 'Numbers 25:12'),
+    S('A covenant of a lasting priesthood for him and his descendants', 'Numbers 25:13'),
+    S('Because he was zealous for his God and made atonement', 'Numbers 25:13'),
+    S('It was counted to him as righteousness forever', 'Psalms 106:31'),
+    S('The Levitical priests will never lack a man to serve', 'Jeremiah 33:18'),
+  ],
+  clues: [
+    C('promise', 'A covenant of peace and a lasting priesthood', 'Numbers 25:12–13'),
+    C('event', 'A plague on Israel stops after one man acts with zeal', 'Numbers 25:7–8'),
+    C('place', 'Given after Israel sins at Peor, near Moab', 'Numbers 25:1–3'),
+    C('who', 'Made with Aaron\'s grandson, the son of Eleazar', 'Numbers 25:11'),
+    C('nt', 'A psalm says his act was counted to him as righteousness', 'Psalms 106:30–31'),
+    C('nt', 'Malachi: my covenant with Levi was one of life and peace', 'Malachi 2:4–5'),
+    C('nt', 'Hebrews: a priest forever, in the order of Melchizedek, not Aaron', 'Hebrews 7:11, 17'),
+  ],
+  quiz: [
+    Q(1, 'Who received the covenant of a lasting priesthood in Numbers 25?', 'Phinehas', ['Eleazar', 'Aaron', 'Korah'], 'Numbers 25:11–13'),
+    Q(1, 'Whose grandson was Phinehas?', 'Aaron\'s', ['Moses\'', 'Levi\'s', 'Joshua\'s'], 'Numbers 25:11', ['aaron', 'aarons']),
+    Q(1, 'What stopped when Phinehas acted?', 'A plague on Israel', ['A drought in the land', 'A war with Moab', 'A famine in the camp'], 'Numbers 25:8', ['the plague', 'plague']),
+    Q(1, 'What did God call the covenant He gave Phinehas, besides a priesthood?', 'A covenant of peace', ['A covenant of salt', 'A covenant of love', 'A covenant of life'], 'Numbers 25:12', ['peace', 'covenant of peace']),
+    Q(1, 'Why did God give Phinehas this covenant?', 'He was zealous for God\'s honor', ['He led Israel across the Jordan', 'He carried the ark into battle', 'He wrote down the Law for Israel'], 'Numbers 25:11–13', [], true),
+    Q(1, 'Which false god did Israel join themselves to at Peor?', 'Baal of Peor', ['Molech', 'Dagon', 'Asherah'], 'Numbers 25:3', ['baal', 'baal of peor', 'baal peor']),
+    Q(2, 'How many people died in the plague at Peor?', '24,000', ['3,000', '14,700', '70,000'], 'Numbers 25:9', ['24000', 'twenty four thousand']),
+    Q(2, 'Who was Phinehas\'s father?', 'Eleazar', ['Ithamar', 'Nadab', 'Gershom'], 'Numbers 25:11'),
+    Q(2, 'Which people\'s women led Israel into sin at Peor?', 'Moab\'s', ['Egypt\'s', 'Edom\'s', 'Philistia\'s'], 'Numbers 25:1', ['moab', 'moabite', 'moabites']),
+    Q(2, 'Which psalm says Phinehas\'s act "was counted to him as righteousness"?', 'Psalm 106', ['Psalm 23', 'Psalm 51', 'Psalm 110'], 'Psalms 106:30–31', ['106']),
+    Q(2, 'Which prophet says God\'s covenant with Levi was "of life and peace"?', 'Malachi', ['Haggai', 'Zechariah', 'Joel'], 'Malachi 2:4–5'),
+    Q(2, 'What does God compare His covenants with David and the Levites to in Jeremiah 33?', 'His covenant with day and night', ['The countless stars of heaven', 'The sand on the seashore', 'The mountains around Zion'], 'Jeremiah 33:20–21', [], true),
+    Q(2, 'What does Numbers 25:13 say Phinehas did for the people?', 'He made atonement for them', ['He prayed forty days for them', 'He led them out of Moab', 'He gave them new laws'], 'Numbers 25:13', ['atonement', 'made atonement']),
+    Q(3, 'What is God\'s lasting covenant with Aaron\'s priests called in Numbers 18:19?', 'A covenant of salt', ['A covenant of oil', 'A covenant of bread', 'A covenant of fire'], 'Numbers 18:19', ['salt']),
+    Q(3, 'Which priestly family, descended from Phinehas, served in Solomon\'s temple and Ezekiel\'s vision?', 'The sons of Zadok', ['The sons of Eli', 'The sons of Korah', 'The sons of Ithamar'], 'Ezekiel 44:15', ['zadok', 'zadokites']),
+    Q(3, 'Hebrews 7 says Jesus is a priest in the order of whom?', 'Melchizedek', ['Aaron', 'Phinehas', 'Levi'], 'Hebrews 7:17'),
+    Q(3, 'Which tribe did Jesus come from, which Hebrews says Moses never linked to priests?', 'Judah', ['Levi', 'Benjamin', 'Ephraim'], 'Hebrews 7:14'),
+    Q(3, 'Nehemiah prays against those who defiled "the covenant of the priesthood and of the…" whom?', 'The Levites', ['The elders', 'The prophets', 'The kings'], 'Nehemiah 13:29', ['levites']),
+    Q(3, 'Why does Hebrews 7:24 say Jesus holds His priesthood permanently?', 'Because He lives forever', ['Because He is from Levi', 'Because the temple stands', 'Because Aaron chose Him'], 'Hebrews 7:24', [], true),
+    Q(3, 'Which judge-era story mentions Phinehas serving before the ark at Bethel?', 'The war against Benjamin', ['Gideon and the Midianites', 'Samson and the Philistines', 'Ruth and Boaz'], 'Judges 20:27–28', [], true),
+  ],
+  fulfill: [
+    F('Numbers 25:13', 'A lasting priesthood for Phinehas\'s line', 'Hebrews 7:23–24', 'Jesus holds His priesthood permanently, since He lives forever', true),
+    F('Numbers 25:13', 'He made atonement for the people', 'Hebrews 2:17', 'Jesus became a merciful high priest to make atonement', true),
+    F('Jeremiah 33:18', 'Priests will never lack a man to offer sacrifices', 'Hebrews 10:11–12', 'Christ offered one sacrifice for sins for all time', false),
+    F('Psalms 110:4', 'A priest forever, in the order of Melchizedek', 'Hebrews 5:5–6', 'God appoints Christ as that forever priest', true),
+    F('Isaiah 61:6', 'You will be called priests of the LORD', 'Revelation 1:6', 'Jesus has made us a kingdom, priests to God', false),
+  ],
+};
