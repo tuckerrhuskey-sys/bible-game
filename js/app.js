@@ -9,6 +9,7 @@ import { storyRoute, resetStory } from './story/screens.js';
 import { mapRoute, resetMap } from './map/screens.js';
 import { comboRoute, resetCombo } from './combo/screens.js';
 import { prophecyRoute, resetProphecy } from './prophecy/screens.js';
+import { genreRoute, resetGenre } from './genre/screens.js';
 
 const app = document.getElementById('app');
 const titleEl = document.getElementById('title');
@@ -26,7 +27,7 @@ const MODES = [
   { name: 'Themes', icon: '🎯', soon: true },
   { name: 'History & Culture', icon: '🏛️', soon: true },
   { name: 'Hebrew & Greek', icon: 'א', soon: true },
-  { name: 'Genres', icon: '🏷️', soon: true },
+  { id: 'genre', name: 'Genres', icon: '🏷️', desc: 'Read poetry, law, prophecy, parables, and letters the way they were written', route: '#/genre' },
 ];
 
 // ---------- progress helpers ----------
@@ -238,12 +239,12 @@ function settings() {
       h('ol', { class: 'tight' }, h('li', {}, 'Open this page in Safari.'), h('li', {}, 'Tap the Share button (square with an arrow).'), h('li', {}, 'Tap "Add to Home Screen", then "Add".')),
       h('p', { class: 'sub' }, 'It then opens like an app and works offline.')),
     h('div', { class: 'card' }, h('h3', {}, 'About the verses'),
-      h('p', {}, 'This app doesn\'t contain the Bible. The only Scripture text it shows is one key verse per chapter, plus a small set of famous verses and passages for Verse Memory, in the World English Bible (public domain). Everything else points you to the reference so you can read it yourself.')),
+      h('p', {}, 'This app doesn\'t contain the Bible. The only Scripture text it shows is one key verse per chapter, plus a small set of famous verses and passages for Verse Memory and about 50 single verses for the Genres mode\'s Parallelism Puzzles, in the World English Bible (public domain). Everything else points you to the reference so you can read it yourself.')),
     h('div', { class: 'card' }, h('h3', {}, 'Reset progress'),
-      h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, and prophecy on this device.'),
+      h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, prophecy, and genre on this device.'),
       h('button', { class: 'btn secondary', onclick: (e) => {
         const b = e.currentTarget;
-        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
+        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); resetGenre(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
         b.dataset.armed = '1'; b.textContent = 'Tap again to confirm';
       } }, 'Reset all progress')),
   );
@@ -265,6 +266,7 @@ async function route({ keepScroll = false } = {}) {
   try {
     if (!parts.length) return home();
     if (parts[0] === 'settings') return settings();
+    if (parts[0] === 'genre') { cleanup = (await genreRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'prophecy') { cleanup = (await prophecyRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'map') { cleanup = (await mapRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'story') { cleanup = (await storyRoute(app, parts.slice(1), setHeader)) || null; return; }
