@@ -365,3 +365,21 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .pr-item .ref { margin-right: 4px; }
 .pr-nt { margin-top: 3px; padding-left: 10px; }
 .pr-item.seen .pr-ot::after { content: ' ✓'; color: var(--good); font-weight: 700; }
+
+/* Themes */
+.th-sky { display: block; width: 100%; height: auto; margin: 4px 0; }
+.th-sky line { stroke: var(--line); stroke-width: 1.5; }
+.th-sky line.lit { stroke: var(--gold); stroke-width: 2; }
+.th-sky circle { fill: var(--card); stroke: var(--muted); stroke-width: 1.2; }
+.th-sky circle.lit { fill: var(--gold); stroke: var(--gold); }
+.th-sky.small { max-width: 220px; margin: 6px 0 0; }
+.th-q { margin: 10px 0; }
+.th-note { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; resize: vertical; }
+.th-note:focus { outline: none; border-color: var(--accent-2); }
+.th-saved { display: block; min-height: 1em; margin: 2px 0 0; }
+.th-written { white-space: pre-wrap; }
+.th-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.th-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; box-shadow: var(--shadow); }
+.th-card.locked { opacity: .55; text-align: center; }
+.th-name { font-weight: 700; color: var(--accent); }
+.th-mean { margin: 3px 0 6px; font-size: 15px; }
