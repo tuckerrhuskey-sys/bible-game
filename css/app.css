@@ -365,3 +365,10 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .pr-item .ref { margin-right: 4px; }
 .pr-nt { margin-top: 3px; padding-left: 10px; }
 .pr-item.seen .pr-ot::after { content: ' ✓'; color: var(--good); font-weight: 700; }
+
+/* ---------- Old + New Combo ---------- */
+.cb-head { display: flex; justify-content: space-between; align-items: center; }
+.cb-all { border: 0; background: none; color: var(--accent); font-weight: 600; font-size: 14px; padding: 8px 4px; cursor: pointer; }
+.cb-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+.cb-wrap .mp-chip { font-size: 15px; padding: 9px 14px; }
+.cb-done { position: sticky; bottom: calc(env(safe-area-inset-bottom) + 10px); margin-top: 18px; }
