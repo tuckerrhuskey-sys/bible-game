@@ -7,6 +7,7 @@ import { memoryRoute, resetMemory } from './memory/screens.js';
 import { peopleRoute, resetPeople } from './people/screens.js';
 import { storyRoute, resetStory } from './story/screens.js';
 import { mapRoute, resetMap } from './map/screens.js';
+import { comboRoute, resetCombo } from './combo/screens.js';
 import { prophecyRoute, resetProphecy } from './prophecy/screens.js';
 import { themesRoute, resetThemes } from './themes/screens.js';
 
@@ -77,7 +78,7 @@ function booksHub() {
     h('div', { class: 'list' },
       h('a', { class: 'tile big', href: '#/books/OT' }, h('span', { class: 'icon' }, '📜'), h('div', { class: 'body' }, h('div', { class: 'name' }, 'Old Testament'), h('div', { class: 'sub' }, `${count('OT')} books · Genesis to Malachi`)), h('span', { class: 'end' }, '›')),
       h('a', { class: 'tile big', href: '#/books/NT' }, h('span', { class: 'icon' }, '✝️'), h('div', { class: 'body' }, h('div', { class: 'name' }, 'New Testament'), h('div', { class: 'sub' }, `${count('NT')} books · Matthew to Revelation`)), h('span', { class: 'end' }, '›')),
-      h('div', { class: 'tile big disabled' }, h('span', { class: 'icon' }, '🔀'), h('div', { class: 'body' }, h('div', { class: 'name' }, 'Combo'), h('div', { class: 'sub' }, 'Mixed games across both testaments')), h('span', { class: 'badge' }, 'Coming later'))),
+      h('a', { class: 'tile big', href: '#/books/combo' }, h('span', { class: 'icon' }, '🔀'), h('div', { class: 'body' }, h('div', { class: 'name' }, 'Old + New Combo'), h('div', { class: 'sub' }, 'All 66 books together, with mixed games')), h('span', { class: 'end' }, '›'))),
     h('div', { class: 'note' }, 'Books marked ', h('span', { class: 'badge deep' }, 'Games'), ' have chapter games ready. Every book has its summary; more games are added book by book.'),
   );
 }
@@ -243,7 +244,7 @@ function settings() {
       h('p', {}, 'Clears every checkmark, memorized verse, character, story era, map place, prophecy, theme, and reflection on this device.'),
       h('button', { class: 'btn secondary', onclick: (e) => {
         const b = e.currentTarget;
-        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetThemes(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
+        if (b.dataset.armed) { store.resetAll(); resetMemory(); resetPeople(); resetStory(); resetMap(); resetProphecy(); resetCombo(); resetThemes(); b.textContent = 'Progress cleared'; b.disabled = true; return; }
         b.dataset.armed = '1'; b.textContent = 'Tap again to confirm';
       } }, 'Reset all progress')),
   );
@@ -271,6 +272,7 @@ async function route({ keepScroll = false } = {}) {
     if (parts[0] === 'story') { cleanup = (await storyRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'people') { cleanup = (await peopleRoute(app, parts.slice(1), setHeader)) || null; return; }
     if (parts[0] === 'memory') { cleanup = (await memoryRoute(app, parts.slice(1), setHeader)) || null; if (typeof cleanup !== 'function') cleanup = null; return; }
+    if (parts[0] === 'books' && parts[1] === 'combo') { cleanup = (await comboRoute(app, parts.slice(2), setHeader)) || null; return; }
     if (parts[0] === 'books') return parts[1] ? testament(parts[1] === 'NT' ? 'NT' : 'OT') : booksHub();
     if (parts[0] === 'book') {
       const [, id, a, b, c] = parts;
