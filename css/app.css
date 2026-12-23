@@ -431,6 +431,26 @@ details.more > .list, details.more > .card { margin-top: 6px; }
 .th-card.locked { opacity: .55; text-align: center; }
 .th-name { font-weight: 700; color: var(--accent); }
 .th-mean { margin: 3px 0 6px; font-size: 15px; }
+/* Genres */
+.gn-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.gn-chip { display: inline-block; font-size: 13px; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--fc); color: var(--ink); background: color-mix(in srgb, var(--fc) 14%, transparent); }
+.gn-fam { margin-bottom: 10px; }
+.gn-fam .tile { border-left: 5px solid var(--fc); }
+.gn-fam .tile.done { border-left-color: var(--good); }
+.gn-sub { color: var(--muted); font-size: 14px; margin-top: 6px; }
+.gn-opt-sub { color: var(--muted); font-size: 13px; font-weight: 400; margin-top: 2px; }
+.gn-quote { display: grid; gap: 6px; margin: 2px 0 8px; }
+.gn-line { display: flex; gap: 8px; font-size: 18px; font-family: Georgia, 'Times New Roman', serif; line-height: 1.35; }
+.gn-line.blank { color: var(--muted); }
+.gn-n { flex: none; font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700; color: var(--accent); background: var(--line); border-radius: 99px; width: 20px; height: 20px; display: grid; place-items: center; margin-top: 3px; }
+.gn-reads { display: flex; flex-wrap: wrap; gap: 10px; }
+.gn-sec { font-size: 13px; color: var(--muted); margin: 10px 2px 6px; }
+.gn-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; }
+.gn-book { position: relative; display: grid; gap: 2px; padding: 8px 8px 8px 12px; border-radius: 8px; text-decoration: none; color: var(--ink); font-size: 13px; font-weight: 600;
+  background: color-mix(in srgb, var(--fc) 18%, var(--card)); border: 1px solid color-mix(in srgb, var(--fc) 50%, transparent);
+  box-shadow: inset 5px 0 0 var(--fc), inset 9px 0 0 var(--ac); }
+.gn-book.seen::after { content: '✓'; position: absolute; top: 4px; right: 6px; color: var(--good); font-weight: 700; }
+.gn-bfam { font-size: 12px; font-weight: 400; }
 
 /* ---------- Old + New Combo ---------- */
 .cb-head { display: flex; justify-content: space-between; align-items: center; }
