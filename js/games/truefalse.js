@@ -30,6 +30,8 @@ export const truefalse = {
   available: (p) => p.tf.length + p.quiz.length >= 5,
   run(root, pack, finish) {
     let deck = statements(pack);
+    // Other two-way sorts can reuse this by naming their own sides (Combo's Old or New?).
+    const [no, yes] = pack.sides || ['False', 'True'];
     const minAnswers = { easy: 5, medium: 8, hard: 12 }[pack.level] || 8;
     let idx = 0, right = 0, wrong = 0, left = SECONDS, over = false, started = false;
     const missed = [];
@@ -97,7 +99,7 @@ export const truefalse = {
         score: right, total,
         passed: total >= minAnswers && right / total >= 0.8,
         note: total < minAnswers ? `Answer at least ${minAnswers} to count on ${pack.level}.` : `${total} answered in ${SECONDS} seconds.`,
-        review: missed.slice(0, 8).map((m) => h('div', {}, `${m.v ? 'TRUE' : 'FALSE'}: ${m.s} `, refEl(pack, m.r))),
+        review: missed.slice(0, 8).map((m) => h('div', {}, `${(m.v ? yes : no).toUpperCase()}: ${m.s} `, refEl(pack, m.r))),
       });
     };
     // Stop the timer if the player leaves the screen mid-run.
@@ -105,10 +107,10 @@ export const truefalse = {
     showCard();
     add(root, 
       timer, scoreEl,
-      h('div', { class: 'tf-hints' }, h('span', {}, '← False'), h('span', {}, 'Timer starts on first answer'), h('span', {}, 'True →')),
+      h('div', { class: 'tf-hints' }, h('span', {}, `← ${no}`), h('span', {}, 'Timer starts on first answer'), h('span', {}, `${yes} →`)),
       stage,
       h('div', { class: 'row tf-btns' },
-        h('button', { class: 'btn false', onclick: () => answer(false) }, '✗ False'),
-        h('button', { class: 'btn true', onclick: () => answer(true) }, '✓ True')));
+        h('button', { class: 'btn false', onclick: () => answer(false) }, pack.sides ? no : '✗ False'),
+        h('button', { class: 'btn true', onclick: () => answer(true) }, pack.sides ? yes : '✓ True')));
   },
 };
