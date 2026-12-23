@@ -1,0 +1,56 @@
+// Covenants: Creation and Adam (Genesis 1–3).
+import { S, C, F } from './helpers.js';
+import { Q } from '../helpers.js';
+
+export default {
+  name: 'Creation and Adam', short: 'Adam', icon: '🌳', main: false,
+  by: 'adam', withWhom: 'Adam, and all humanity through him', key: 'Genesis 1:26–2:17', sign: '',
+  intro: 'Genesis 1–3 never uses the word "covenant", but God gives Adam a calling, a gift, a command, and a warning. Hosea 6:7 says "like Adam they broke the covenant", and Paul sets Adam beside Christ as the two heads of humanity. After the fall, God already promises a Seed who will crush the serpent.',
+  read: [['Creation and the command', 'Genesis 1–2'], ['The fall and the first promise', 'Genesis 3'], ['Adam and Christ', 'Romans 5:12–21']],
+  promises: [
+    S('Be fruitful, fill the earth, and rule over it', 'Genesis 1:28'),
+    S('Every seed plant and fruit tree is given for food', 'Genesis 1:29'),
+    S('Eat freely from every tree of the garden but one', 'Genesis 2:16'),
+    S('Eat from the tree of knowledge and you will die', 'Genesis 2:17'),
+    S('The woman\'s offspring will crush the serpent\'s head', 'Genesis 3:15'),
+  ],
+  clues: [
+    C('who', 'Made with the first man, in a garden', 'Genesis 2:15'),
+    C('promise', 'Be fruitful, multiply, and rule over every living thing', 'Genesis 1:28'),
+    C('promise', 'Don\'t eat from the tree of the knowledge of good and evil', 'Genesis 2:17'),
+    C('promise', 'The woman\'s offspring will crush the serpent\'s head', 'Genesis 3:15'),
+    C('place', 'The Garden of Eden', 'Genesis 2:8'),
+    C('event', 'Cherubim and a flaming sword guard the tree of life', 'Genesis 3:24'),
+    C('nt', 'Hosea: "like Adam they broke the covenant"', 'Hosea 6:7'),
+    C('nt', 'Paul calls Jesus "the last Adam"', '1 Corinthians 15:45'),
+  ],
+  quiz: [
+    Q(1, 'Which tree did God tell Adam not to eat from?', 'The tree of the knowledge of good and evil', ['The tree of life in the middle of the garden', 'The fig tree whose leaves covered them', 'The olive tree beside the river of Eden'], 'Genesis 2:17'),
+    Q(1, 'In whose image were human beings made?', 'God\'s image', ['The angels\' image', 'Adam\'s image', 'The cherubim\'s image'], 'Genesis 1:27', ['god', 'gods']),
+    Q(1, 'What job did God give the first humans in Genesis 1:28?', 'Be fruitful, fill the earth, and rule it', ['Build a city and make a name for themselves', 'Offer the firstborn of every flock', 'Keep the Sabbath and the feasts each year'], 'Genesis 1:28', [], true),
+    Q(1, 'What did God warn would happen if Adam ate from the forbidden tree?', 'He would surely die', ['He would be sent to Egypt', 'He would lose his sight', 'He would be turned to dust at once'], 'Genesis 2:17', ['die', 'death']),
+    Q(1, 'Who did the serpent talk to first?', 'Eve', ['Adam', 'Cain', 'Abel'], 'Genesis 3:1'),
+    Q(1, 'Who will crush the serpent\'s head, according to Genesis 3:15?', 'The woman\'s offspring', ['The cherubim at the gate', 'Adam with his own hands', 'The beasts of the field'], 'Genesis 3:15', ['her offspring', 'her seed', 'the seed of the woman', 'womans offspring', 'the womans seed']),
+    Q(1, 'Where did God put Adam to work it and keep it?', 'The Garden of Eden', ['The land of Nod', 'The plain of Shinar', 'The valley of Hebron'], 'Genesis 2:15', ['eden', 'garden of eden']),
+    Q(2, 'Which prophet said, "like Adam they broke the covenant"?', 'Hosea', ['Amos', 'Micah', 'Joel'], 'Hosea 6:7'),
+    Q(2, 'What guarded the way to the tree of life after the fall?', 'Cherubim and a flaming sword', ['Seraphim with burning coals', 'A wall of fire and a serpent', 'An angel with a trumpet'], 'Genesis 3:24', ['cherubim']),
+    Q(2, 'What did God make to clothe Adam and Eve before sending them out?', 'Garments of skin', ['Aprons of fig leaves', 'Robes of fine linen', 'Cloaks of woven wool'], 'Genesis 3:21', ['skins', 'garments of skins', 'animal skins']),
+    Q(2, 'What would the ground now grow because of Adam\'s sin?', 'Thorns and thistles', ['Briers and nettles', 'Weeds and tares', 'Wormwood and gall'], 'Genesis 3:18'),
+    Q(2, 'What did God give people for food in Genesis 1:29?', 'Every seed plant and fruit tree', ['Every animal that moves', 'Manna and quail from heaven', 'Only the clean animals'], 'Genesis 1:29', [], true),
+    Q(2, 'In Romans 5, who does Paul set side by side with Adam?', 'Christ', ['Moses', 'Abraham', 'Noah'], 'Romans 5:14–15', ['jesus', 'jesus christ']),
+    Q(2, 'What did God do on the seventh day, after finishing creation?', 'He rested and blessed the day', ['He planted the garden in Eden', 'He made the woman from Adam', 'He named the stars of heaven'], 'Genesis 2:2–3', [], true),
+    Q(3, 'What does 1 Corinthians 15:45 call Jesus?', 'The last Adam', ['The second Moses', 'The new Noah', 'The true Israel'], '1 Corinthians 15:45'),
+    Q(3, '"As in Adam all die, so also in Christ all will be…" what?', 'Made alive', ['Made new', 'Set free', 'Called holy'], '1 Corinthians 15:22'),
+    Q(3, 'Romans 5:14 says Adam was a pattern (type) of whom?', 'The one who was to come', ['The prophet like Moses', 'The priest Melchizedek', 'The servant of the LORD'], 'Romans 5:14', ['christ', 'jesus', 'the one to come']),
+    Q(3, 'Through one man\'s disobedience many were made sinners. Through one man\'s obedience many will be made what?', 'Righteous', ['Wise', 'Kings', 'Free'], 'Romans 5:19'),
+    Q(3, 'Which tree did God guard so the man would not eat and live forever?', 'The tree of life', ['The tree of knowledge', 'The cedar of Lebanon', 'The oak of Mamre'], 'Genesis 3:22–24'),
+    Q(3, 'Whose head would strike the offspring\'s heel, in Genesis 3:15?', 'The serpent\'s', ['Cain\'s', 'The cherub\'s', 'Adam\'s'], 'Genesis 3:15', ['serpent', 'the serpent', 'serpents']),
+  ],
+  fulfill: [
+    F('Genesis 3:15', 'The woman\'s offspring will crush the serpent', 'Hebrews 2:14', 'Through His death Jesus breaks the devil\'s power', true),
+    F('Genesis 3:15', 'The serpent will be crushed underfoot', 'Romans 16:20', 'God will soon crush Satan under your feet', false),
+    F('Genesis 2:17', 'You will surely die', 'Romans 5:12', 'Through one man sin and death spread to all', true),
+    F('Genesis 3:24', 'The way to the tree of life is shut', 'Revelation 22:2', 'The tree of life stands open in the new city', false),
+    F('Genesis 1:28', 'Humans are made to rule over creation', 'Hebrews 2:8–9', 'We don\'t see it yet, but we see Jesus crowned', false),
+  ],
+};
